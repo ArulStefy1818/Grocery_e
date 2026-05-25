@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Analytics</title>
+
+  <link rel="stylesheet" href="admin.css">
+
+  <link rel="stylesheet"
+  href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+
+<body>
+
+<!-- SIDEBAR -->
+
+<div class="sidebar">
+
+    <div class="logo-img">
+        <a href="admin.html">
+            <img src="Stackly-logo-Blue.webp" alt="stackly">
+        </a>
+    </div>
+
+   
+
+  <ul>
+
+    <li>
+      <a href="admin.html">
+        <i class="fa-solid fa-chart-line"></i>
+        <span>Dashboard</span>
+      </a>
+    </li>
+
+    <li>
+      <a href="order.html">
+        <i class="fa-solid fa-basket-shopping"></i>
+        <span>Orders</span>
+      </a>
+    </li>
+
+    <li>
+      <a href="product.html">
+        <i class="fa-solid fa-box"></i>
+        <span>Products</span>
+      </a>
+    </li>
+
+    <li>
+      <a href="customersadmin.html">
+        <i class="fa-solid fa-users"></i>
+        <span>Customers</span>
+      </a>
+    </li>
+
+    <li>
+      <a href="analytics.html">
+        <i class="fa-solid fa-chart-pie"></i>
+        <span>Analytics</span>
+      </a>
+    </li>
+
+    <li>
+      <a href="index.html">
+        <i class="fa-solid fa-right-from-bracket"></i>
+        <span>Logout</span>
+      </a>
+    </li>
+
+  </ul>
+
+</div>
+
+<!-- MAIN -->
+
+<div class="main">
+
+  <!-- TOPBAR -->
+
+  <div class="topbar">
+
+    <h1>Admin Dashboard</h1>
+
+    <div class="admin-box">
+
+  <i class="fa-solid fa-user"></i>
+
+  <div>
+    <h4>Admin</h4>
+    <p id="adminEmail"></p>
+  </div>
+
+</div>
+
+  </div>
+
+  <div class="analytics-section">
+
+  <!-- HEADER -->
+  <div class="section-header">
+    <h2>Analytics Overview</h2>
+    <a href="404.html"><button class="add-report-btn">Download Report</button></a>
+  </div>
+
+  <!-- ANALYTICS CARDS -->
+  <div class="analytics-grid">
+
+    <div class="analytics-card">
+      <i class="fa-solid fa-users"></i>
+      <h3>Total Customers</h3>
+      <p>1,245</p>
+      <span class="up">+12% this month</span>
+    </div>
+
+    <div class="analytics-card">
+      <i class="fa-solid fa-cart-shopping"></i>
+      <h3>Total Orders</h3>
+      <p>3,560</p>
+      <span class="up">+8% this week</span>
+    </div>
+
+    <div class="analytics-card">
+      <i class="fa-solid fa-indian-rupee-sign"></i>
+      <h3>Total Revenue</h3>
+      <p>₹8,45,200</p>
+      <span class="up">+15% growth</span>
+    </div>
+
+    <div class="analytics-card">
+      <i class="fa-solid fa-truck"></i>
+      <h3>Deliveries</h3>
+      <p>2,980</p>
+      <span class="down">-3% delay rate</span>
+    </div>
+
+  </div>
+
+</div>
+
+
+
+<script src="admin.js"></script>
+
+</body>
+</html>

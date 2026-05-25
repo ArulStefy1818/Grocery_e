@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>My Order</title>
+
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+  <link rel="stylesheet" href="customer.css">
+</head>
+
+<body>
+
+<!-- =========================
+   SIDEBAR
+========================= -->
+
+<div class="sidebar">
+
+  <div class="logo">
+    <a href="customers.html">
+        <img src="Stackly-logo-Blue.webp" alt="stackly">
+    </a>
+  </div>
+
+  <ul>
+
+    <li>
+      <a href="customers.html" class="active">
+        <i class="fa-solid fa-house"></i>
+        <span>Home</span>
+      </a>
+    </li>
+
+    <li>
+      <a href="Myorder.html">
+        <i class="fa-solid fa-box"></i>
+        <span>My Orders</span>
+      </a>
+    </li>
+
+    <li>
+      <a href="trackorder.html">
+        <i class="fa-solid fa-truck"></i>
+        <span>Track Order</span>
+      </a>
+    </li>
+
+    <li>
+      <a href="wishlist.html">
+        <i class="fa-solid fa-heart"></i>
+        <span>Wishlist</span>
+      </a>
+    </li>
+
+
+    <li>
+      <a href="index.html">
+        <i class="fa-solid fa-right-from-bracket"></i>
+        <span>Logout</span>
+      </a>
+    </li>
+
+  </ul>
+
+</div>
+
+<!-- =========================
+   MAIN CONTENT
+========================= -->
+
+<div class="main">
+
+  <!-- TOPBAR -->
+  <div class="topbar">
+
+    <h2 class="logo-text">Customer Dashboard</h2>
+
+    <div class="user-box">
+      <i class="fa-solid fa-user"></i>
+      <span id="userEmail">user@gmail.com</span>
+    </div>
+
+  </div>
+
+  <!-- WELCOME -->
+  <div class="welcome">
+
+    <h2>Welcome Back 👋</h2>
+    <p>Manage your orders and shopping easily</p>
+
+  </div>
+
+  <div class="section-header">
+  <h2>My Orders</h2>
+</div>
+
+<div class="orders-grid">
+
+  <!-- ORDER 1 -->
+  <div class="order-card">
+
+    <div class="order-top">
+      <h3>Order #1001</h3>
+      <span class="status delivered">Delivered</span>
+    </div>
+
+    <p><b>Items:</b> Milk, Bread, Eggs, Butter</p>
+    <p><b>Date:</b> 18 May 2026</p>
+    <p><b>Total:</b> ₹320</p>
+
+    <a href="404.html"><button class="view-btn">View Details</button></a>
+  </div>
+
+  <!-- ORDER 2 -->
+  <div class="order-card">
+
+    <div class="order-top">
+      <h3>Order #1002</h3>
+      <span class="status pending">Pending</span>
+    </div>
+
+    <p><b>Items:</b> Rice, Sunflower Oil, Sugar</p>
+    <p><b>Date:</b> 20 May 2026</p>
+    <p><b>Total:</b> ₹890</p>
+
+    <a href="trackorder.html"><button class="view-btn">Track Order</button></a>
+  </div>
+
+  <!-- ORDER 3 -->
+  <div class="order-card">
+
+    <div class="order-top">
+      <h3>Order #1003</h3>
+      <span class="status shipped">Shipped</span>
+    </div>
+
+    <p><b>Items:</b> Snacks, Fruits, Juice</p>
+    <p><b>Date:</b> 21 May 2026</p>
+    <p><b>Total:</b> ₹540</p>
+
+    <a href="trackorder.html"><button class="view-btn">Track Order</button></a>
+  </div>
+
+</div>
+
+
+<script src="customers.js"></script>
+
+</body>
+</html>

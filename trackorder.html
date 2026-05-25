@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>TrackOrder</title>
+
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+  <link rel="stylesheet" href="customer.css">
+</head>
+
+<body>
+
+<!-- =========================
+   SIDEBAR
+========================= -->
+
+<div class="sidebar">
+
+  <div class="logo">
+    <a href="customers.html">
+        <img src="Stackly-logo-Blue.webp" alt="stackly">
+    </a>
+  </div>
+
+  <ul>
+
+    <li>
+      <a href="customers.html" class="active">
+        <i class="fa-solid fa-house"></i>
+        <span>Home</span>
+      </a>
+    </li>
+
+    <li>
+      <a href="Myorder.html">
+        <i class="fa-solid fa-box"></i>
+        <span>My Orders</span>
+      </a>
+    </li>
+
+    <li>
+      <a href="trackorder.html">
+        <i class="fa-solid fa-truck"></i>
+        <span>Track Order</span>
+      </a>
+    </li>
+
+    <li>
+      <a href="wishlist.html">
+        <i class="fa-solid fa-heart"></i>
+        <span>Wishlist</span>
+      </a>
+    </li>
+
+
+    <li>
+      <a href="index.html">
+        <i class="fa-solid fa-right-from-bracket"></i>
+        <span>Logout</span>
+      </a>
+    </li>
+
+  </ul>
+
+</div>
+
+<!-- =========================
+   MAIN CONTENT
+========================= -->
+
+<div class="main">
+
+  <!-- TOPBAR -->
+  <div class="topbar">
+
+    <h2 class="logo-text">Customer Dashboard</h2>
+
+    <div class="user-box">
+      <i class="fa-solid fa-user"></i>
+      <span id="userEmail">user@gmail.com</span>
+    </div>
+
+  </div>
+
+  <!-- WELCOME -->
+  <div class="welcome">
+
+    <h2>Welcome Back 👋</h2>
+    <p>Manage your orders and shopping easily</p>
+
+  </div>
+
+  <div class="section-header">
+  <h2>Track Your Order</h2>
+</div>
+
+<div class="track-card">
+
+  <div class="track-header">
+    <h3>Order #1002</h3>
+    <span class="status shipped">In Transit</span>
+  </div>
+
+  <p><b>Delivery Address:</b> Chennai, Tamil Nadu</p>
+  <p><b>Expected Delivery:</b> Today, 8:00 PM</p>
+
+  <!-- PROGRESS TRACKER -->
+  <div class="tracker">
+
+    <div class="step completed">
+      <i class="fa-solid fa-check"></i>
+      <span>Order Placed</span>
+    </div>
+
+    <div class="step completed">
+      <i class="fa-solid fa-check"></i>
+      <span>Packed</span>
+    </div>
+
+    <div class="step active">
+      <i class="fa-solid fa-truck"></i>
+      <span>On the Way</span>
+    </div>
+
+    <div class="step">
+      <i class="fa-solid fa-house"></i>
+      <span>Delivered</span>
+    </div>
+
+  </div>
+
+  <button class="track-btn">Refresh Status</button>
+
+</div>
+
+<div class="section-header">
+  <h2>Track Your Order</h2>
+</div>
+
+<div class="track-card">
+
+  <div class="track-header">
+    <h3>Order #1003</h3>
+    <span class="status shipped">In Transit</span>
+  </div>
+
+  <p><b>Delivery Address:</b> Chennai, Tamil Nadu</p>
+  <p><b>Expected Delivery:</b> Today, 8:00 PM</p>
+
+  <!-- PROGRESS TRACKER -->
+  <div class="tracker">
+
+    <div class="step completed">
+      <i class="fa-solid fa-check"></i>
+      <span>Order Placed</span>
+    </div>
+
+    <div class="step completed">
+      <i class="fa-solid fa-check"></i>
+      <span>Packed</span>
+    </div>
+
+    <div class="step active">
+      <i class="fa-solid fa-truck"></i>
+      <span>On the Way</span>
+    </div>
+
+    <div class="step">
+      <i class="fa-solid fa-house"></i>
+      <span>Delivered</span>
+    </div>
+
+  </div>
+
+  <button class="track-btn">Refresh Status</button>
+
+</div>
+
+
+<script src="customers.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,1087 @@
+/* =========================
+   GLOBAL
+========================= */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+}
+
+body {
+  background: #f4f6fb;
+  overflow-x: hidden;
+}
+
+/* =========================
+   SIDEBAR
+========================= */
+
+.sidebar {
+  position: fixed;
+  top: 0;
+  left: 0;
+
+  width: 240px;
+  height: 100vh;
+
+  background: linear-gradient(180deg, #410445, #6A0572, #A5158C);
+
+  padding: 20px 15px;
+
+  color: #fff;
+
+  box-shadow: 5px 0 25px rgba(0,0,0,0.15);
+
+  animation: slideIn 0.8s ease;
+}
+
+/* LOGO */
+
+.sidebar .logo {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.sidebar .logo img {
+  width: 140px;
+  filter: brightness(0) invert(1);
+  transition: 0.3s ease;
+}
+
+.sidebar .logo img:hover {
+  transform: scale(1.05);
+}
+
+/* MENU */
+
+.sidebar ul {
+  list-style: none;
+}
+
+.sidebar ul li {
+  margin: 10px 0;
+}
+
+.sidebar ul li a {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+
+  color: #fff;
+  text-decoration: none;
+
+  padding: 12px;
+  border-radius: 12px;
+
+  transition: 0.3s ease;
+}
+
+.sidebar ul li a i {
+  font-size: 18px;
+}
+
+.sidebar ul li a:hover,
+.sidebar ul li a.active {
+  background: rgba(255,255,255,0.15);
+  transform: translateX(6px);
+}
+
+/* =========================
+   MAIN
+========================= */
+
+.main {
+  margin-left: 240px;
+  padding: 20px;
+}
+
+/* =========================
+   TOPBAR
+========================= */
+
+.topbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  background: #fff;
+  padding: 15px 20px;
+
+  border-radius: 15px;
+
+  box-shadow: 0 8px 20px rgba(0,0,0,0.08);
+
+  margin-bottom: 20px;
+
+  animation: fadeDown 0.8s ease;
+}
+
+.logo-text {
+  color: #410445;
+  font-weight: 700;
+}
+
+/* USER BOX */
+
+.user-box {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+
+  background: #f3f3f3;
+  padding: 8px 12px;
+  border-radius: 20px;
+}
+
+/* =========================
+   WELCOME CARD
+========================= */
+
+.welcome {
+  background: linear-gradient(135deg, #410445, #A5158C);
+  color: #fff;
+
+  padding: 20px;
+  border-radius: 18px;
+
+  margin-bottom: 20px;
+
+  animation: fadeUp 1s ease;
+}
+
+.welcome h2 {
+  font-size: 22px;
+}
+
+.welcome p {
+  font-size: 13px;
+  opacity: 0.9;
+}
+
+/* =========================
+   GRID CARDS
+========================= */
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 15px;
+
+  margin-bottom: 20px;
+}
+
+.card {
+  background: #fff;
+  padding: 18px;
+
+  border-radius: 18px;
+
+  box-shadow: 0 8px 20px rgba(0,0,0,0.08);
+
+  transition: 0.4s ease;
+
+  animation: fadeUp 1s ease;
+}
+
+.card:hover {
+  transform: translateY(-6px);
+}
+
+/* ICON */
+
+.card i {
+  font-size: 24px;
+  color: #A5158C;
+  margin-bottom: 10px;
+}
+
+/* =========================
+   ORDERS
+========================= */
+
+.orders h2 {
+  margin-bottom: 10px;
+  color: #410445;
+}
+
+.order {
+  display: flex;
+  justify-content: space-between;
+
+  padding: 12px 0;
+  border-bottom: 1px solid #eee;
+
+  animation: fadeUp 0.8s ease;
+}
+
+/* STATUS */
+
+.status {
+  padding: 5px 10px;
+  border-radius: 20px;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.delivered {
+  background: #ddffea;
+  color: #0a8a43;
+}
+
+.pending {
+  background: #fff3d8;
+  color: #d18a00;
+}
+
+.shipped {
+  background: #e0e7ff;
+  color: #3730a3;
+}
+
+/* =========================
+   ANIMATIONS
+========================= */
+
+@keyframes slideIn {
+  from {
+    transform: translateX(-100%);
+  }
+  to {
+    transform: translateX(0);
+  }
+}
+
+@keyframes fadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes fadeDown {
+  from {
+    opacity: 0;
+    transform: translateY(-20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* =========================
+   RESPONSIVE
+========================= */
+
+/* TABLET */
+@media (max-width: 992px) {
+
+  .sidebar {
+    width: 80px;
+  }
+
+  .sidebar ul li a span {
+    display: none;
+  }
+
+  .main {
+    margin-left: 80px;
+  }
+
+  .grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+/* MOBILE */
+@media (max-width: 600px) {
+
+  .sidebar {
+    width: 100%;
+    height: 70px;
+
+    bottom: 0;
+    top: auto;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+
+  .sidebar ul {
+    display: flex;
+    justify-content: space-around;
+    width: 100%;
+  }
+
+  .sidebar ul li a {
+    flex-direction: column;
+    font-size: 10px;
+    gap: 4px;
+    padding: 8px;
+  }
+
+  .sidebar .logo {
+    display: none;
+  }
+
+  .main {
+    margin-left: 0;
+    padding-bottom: 90px;
+  }
+
+  .grid {
+    grid-template-columns: 1fr;
+  }
+
+  .topbar {
+    flex-direction: column;
+    gap: 10px;
+  }
+}
+
+/* =========================
+   SECTION HEADER
+========================= */
+
+.section-header {
+  margin-bottom: 15px;
+}
+
+.section-header h2 {
+  font-size: 22px;
+  color: #410445;
+  animation: fadeDown 0.6s ease;
+}
+
+/* =========================
+   TRACK CARD
+========================= */
+
+.track-card {
+  background: #fff;
+  padding: 20px;
+
+  border-radius: 18px;
+
+  box-shadow: 0 10px 25px rgba(0,0,0,0.08);
+
+  animation: fadeUp 0.8s ease;
+  transition: 0.3s ease;
+}
+
+.track-card:hover {
+  transform: translateY(-5px);
+}
+
+/* =========================
+   HEADER
+========================= */
+
+.track-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  margin-bottom: 12px;
+}
+
+.track-header h3 {
+  color: #410445;
+}
+
+/* STATUS BADGE */
+.status {
+  padding: 6px 12px;
+  border-radius: 20px;
+
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.shipped {
+  background: #e0e7ff;
+  color: #3730a3;
+}
+
+/* =========================
+   TEXT
+========================= */
+
+.track-card p {
+  font-size: 14px;
+  color: #555;
+
+  margin: 6px 0;
+}
+
+/* =========================
+   TRACKER (PROGRESS BAR)
+========================= */
+
+.tracker {
+  display: flex;
+  justify-content: space-between;
+
+  margin-top: 20px;
+  position: relative;
+}
+
+/* LINE */
+.tracker::before {
+  content: "";
+  position: absolute;
+
+  top: 18px;
+  left: 0;
+  right: 0;
+
+  height: 3px;
+  background: #eee;
+
+  z-index: 0;
+}
+
+/* STEP */
+.step {
+  width: 25%;
+  text-align: center;
+
+  position: relative;
+  z-index: 1;
+
+  animation: fadeUp 1s ease;
+}
+
+/* ICON */
+.step i {
+  width: 38px;
+  height: 38px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  margin: 0 auto 6px auto;
+
+  border-radius: 50%;
+
+  background: #eee;
+  color: #777;
+
+  transition: 0.3s ease;
+}
+
+/* TEXT */
+.step span {
+  font-size: 12px;
+  color: #666;
+}
+
+/* =========================
+   COMPLETED STEP
+========================= */
+
+.step.completed i {
+  background: #16a34a;
+  color: #fff;
+
+  box-shadow: 0 0 10px rgba(22,163,74,0.4);
+}
+
+/* =========================
+   ACTIVE STEP (ANIMATED)
+========================= */
+
+.step.active i {
+  background: #A5158C;
+  color: #fff;
+
+  animation: pulse 1.5s infinite;
+}
+
+/* =========================
+   BUTTON
+========================= */
+
+.track-btn {
+  margin-top: 18px;
+
+  width: 100%;
+  padding: 12px;
+
+  border: none;
+  border-radius: 12px;
+
+  background: linear-gradient(135deg, #410445, #A5158C);
+  color: #fff;
+
+  font-weight: 600;
+
+  cursor: pointer;
+
+  transition: 0.3s ease;
+}
+
+.track-btn:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 10px 20px rgba(165,21,140,0.3);
+}
+
+/* =========================
+   ANIMATIONS
+========================= */
+
+@keyframes fadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes fadeDown {
+  from {
+    opacity: 0;
+    transform: translateY(-20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes pulse {
+  0% {
+    box-shadow: 0 0 0 0 rgba(165,21,140,0.5);
+  }
+  70% {
+    box-shadow: 0 0 0 12px rgba(165,21,140,0);
+  }
+  100% {
+    box-shadow: 0 0 0 0 rgba(165,21,140,0);
+  }
+}
+
+/* =========================
+   RESPONSIVE DESIGN
+========================= */
+
+/* TABLET */
+@media (max-width: 768px) {
+
+  .track-header {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 8px;
+  }
+
+  .tracker {
+    flex-direction: column;
+    gap: 20px;
+  }
+
+  .tracker::before {
+    display: none;
+  }
+
+  .step {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    width: 100%;
+  }
+
+  .step i {
+    margin: 0;
+  }
+}
+
+/* MOBILE */
+@media (max-width: 480px) {
+
+  .track-card {
+    padding: 15px;
+  }
+
+  .section-header h2 {
+    font-size: 18px;
+  }
+
+  .track-btn {
+    font-size: 14px;
+    padding: 10px;
+  }
+}
+
+/* =========================
+   SECTION HEADER
+========================= */
+
+.section-header {
+  margin-bottom: 20px;
+  animation: fadeDown 0.6s ease;
+}
+
+.section-header h2 {
+  font-size: 22px;
+  color: #410445;
+}
+
+/* =========================
+   GRID
+========================= */
+
+.orders-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 18px;
+}
+
+/* =========================
+   ORDER CARD
+========================= */
+
+.order-card {
+  background: #fff;
+
+  padding: 18px;
+  border-radius: 18px;
+
+  box-shadow: 0 10px 25px rgba(0,0,0,0.08);
+
+  transition: 0.4s ease;
+
+  animation: fadeUp 0.8s ease;
+  position: relative;
+  overflow: hidden;
+}
+
+/* hover effect */
+.order-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 15px 35px rgba(165,21,140,0.15);
+}
+
+/* decorative glow */
+.order-card::before {
+  content: "";
+  position: absolute;
+
+  width: 120px;
+  height: 120px;
+
+  background: rgba(165,21,140,0.08);
+  border-radius: 50%;
+
+  top: -40px;
+  right: -40px;
+}
+
+/* =========================
+   ORDER TOP
+========================= */
+
+.order-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  margin-bottom: 12px;
+}
+
+.order-top h3 {
+  color: #410445;
+}
+
+/* =========================
+   TEXT
+========================= */
+
+.order-card p {
+  font-size: 14px;
+  color: #555;
+  margin: 6px 0;
+}
+
+/* =========================
+   BUTTON
+========================= */
+
+.view-btn {
+  margin-top: 12px;
+
+  width: 100%;
+  padding: 12px;
+
+  border: none;
+  border-radius: 12px;
+
+  background: linear-gradient(135deg, #410445, #A5158C);
+  color: #fff;
+
+  font-weight: 600;
+
+  cursor: pointer;
+
+  transition: 0.3s ease;
+}
+
+.view-btn:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 10px 20px rgba(165,21,140,0.25);
+}
+
+/* =========================
+   STATUS BADGES
+========================= */
+
+.status {
+  padding: 5px 10px;
+  border-radius: 20px;
+
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.delivered {
+  background: #ddffea;
+  color: #0a8a43;
+}
+
+.pending {
+  background: #fff3d8;
+  color: #d18a00;
+}
+
+.shipped {
+  background: #e0e7ff;
+  color: #3730a3;
+}
+
+/* =========================
+   ANIMATIONS
+========================= */
+
+@keyframes fadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes fadeDown {
+  from {
+    opacity: 0;
+    transform: translateY(-20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* =========================
+   TABLET
+========================= */
+
+@media (max-width: 768px) {
+  .orders-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+/* =========================
+   MOBILE
+========================= */
+
+@media (max-width: 600px) {
+  .orders-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .section-header h2 {
+    font-size: 18px;
+  }
+
+  .order-card {
+    padding: 15px;
+  }
+
+  .view-btn {
+    font-size: 14px;
+    padding: 10px;
+  }
+}
+
+/* =========================
+   SECTION HEADER
+========================= */
+
+.section-header {
+  margin-bottom: 20px;
+  animation: fadeDown 0.6s ease;
+}
+
+.section-header h2 {
+  font-size: 22px;
+  color: #410445;
+}
+
+/* =========================
+   GRID LAYOUT
+========================= */
+
+.wishlist-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 18px;
+}
+
+/* =========================
+   WISHLIST CARD
+========================= */
+
+.wishlist-card {
+  background: #fff;
+
+  display: flex;
+  gap: 15px;
+
+  padding: 15px;
+
+  border-radius: 18px;
+
+  box-shadow: 0 10px 25px rgba(0,0,0,0.08);
+
+  transition: 0.4s ease;
+
+  animation: fadeUp 0.8s ease;
+  position: relative;
+  overflow: hidden;
+}
+
+/* hover effect */
+.wishlist-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 15px 35px rgba(165,21,140,0.15);
+}
+
+/* decorative glow */
+.wishlist-card::before {
+  content: "";
+  position: absolute;
+
+  width: 120px;
+  height: 120px;
+
+  background: rgba(165,21,140,0.08);
+  border-radius: 50%;
+
+  top: -40px;
+  right: -40px;
+}
+
+/* =========================
+   IMAGE
+========================= */
+
+.wishlist-img {
+  width: 90px;
+  height: 90px;
+
+  flex-shrink: 0;
+
+  border-radius: 14px;
+  overflow: hidden;
+}
+
+.wishlist-img img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+
+  transition: 0.4s ease;
+}
+
+.wishlist-card:hover .wishlist-img img {
+  transform: scale(1.1);
+}
+
+/* =========================
+   DETAILS
+========================= */
+
+.wishlist-details h3 {
+  font-size: 16px;
+  color: #410445;
+  margin-bottom: 4px;
+}
+
+.wishlist-details p {
+  font-size: 13px;
+  color: #666;
+  margin-bottom: 10px;
+}
+
+/* =========================
+   PRICE + STOCK
+========================= */
+
+.wishlist-info {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  margin-bottom: 10px;
+}
+
+.price {
+  font-size: 16px;
+  font-weight: 700;
+  color: #A5158C;
+}
+
+.stock {
+  padding: 4px 10px;
+  border-radius: 20px;
+  font-size: 11px;
+  font-weight: 600;
+}
+
+/* STOCK COLORS */
+.in-stock {
+  background: #ddffea;
+  color: #0a8a43;
+}
+
+.low-stock {
+  background: #fff3d8;
+  color: #d18a00;
+}
+
+/* =========================
+   BUTTONS
+========================= */
+
+.wishlist-actions {
+  display: flex;
+  gap: 10px;
+}
+
+.add-cart-btn,
+.remove-btn {
+  flex: 1;
+
+  border: none;
+  padding: 8px;
+
+  border-radius: 10px;
+
+  font-size: 12px;
+  font-weight: 600;
+
+  cursor: pointer;
+
+  transition: 0.3s ease;
+}
+
+/* ADD TO CART */
+.add-cart-btn {
+  background: linear-gradient(135deg, #410445, #A5158C);
+  color: #fff;
+}
+
+.add-cart-btn:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 8px 18px rgba(165,21,140,0.25);
+}
+
+/* REMOVE */
+.remove-btn {
+  background: #ffe5e5;
+  color: #d10000;
+}
+
+.remove-btn:hover {
+  background: #ffd1d1;
+  transform: translateY(-3px);
+}
+
+/* =========================
+   ANIMATIONS
+========================= */
+
+@keyframes fadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes fadeDown {
+  from {
+    opacity: 0;
+    transform: translateY(-20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* =========================
+   TABLET
+========================= */
+
+@media (max-width: 768px) {
+  .wishlist-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .wishlist-card {
+    flex-direction: column;
+    text-align: center;
+    align-items: center;
+  }
+
+  .wishlist-img {
+    width: 120px;
+    height: 120px;
+  }
+}
+
+/* =========================
+   MOBILE
+========================= */
+
+@media (max-width: 600px) {
+  .wishlist-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .section-header h2 {
+    font-size: 18px;
+  }
+
+  .wishlist-actions {
+    flex-direction: column;
+  }
+}

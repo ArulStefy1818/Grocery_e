@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Orders</title>
+
+  <link rel="stylesheet" href="admin.css">
+
+  <link rel="stylesheet"
+  href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+
+<body>
+
+<!-- SIDEBAR -->
+
+<div class="sidebar">
+
+    <div class="logo-img">
+        <a href="admin.html">
+            <img src="Stackly-logo-Blue.webp" alt="stackly">
+        </a>
+    </div>
+
+   
+
+  <ul>
+
+    <li>
+      <a href="admin.html">
+        <i class="fa-solid fa-chart-line"></i>
+        <span>Dashboard</span>
+      </a>
+    </li>
+
+    <li>
+      <a href="order.html">
+        <i class="fa-solid fa-basket-shopping"></i>
+        <span>Orders</span>
+      </a>
+    </li>
+
+    <li>
+      <a href="product.html">
+        <i class="fa-solid fa-box"></i>
+        <span>Products</span>
+      </a>
+    </li>
+
+    <li>
+      <a href="customersadmin.html">
+        <i class="fa-solid fa-users"></i>
+        <span>Customers</span>
+      </a>
+    </li>
+
+    <li>
+      <a href="analytics.html">
+        <i class="fa-solid fa-chart-pie"></i>
+        <span>Analytics</span>
+      </a>
+    </li>
+
+    <li>
+      <a href="index.html">
+        <i class="fa-solid fa-right-from-bracket"></i>
+        <span>Logout</span>
+      </a>
+    </li>
+
+  </ul>
+
+</div>
+
+<!-- MAIN -->
+
+<div class="main">
+
+  <!-- TOPBAR -->
+
+  <div class="topbar">
+
+    <h1>Admin Dashboard</h1>
+
+    <div class="admin-box">
+
+  <i class="fa-solid fa-user"></i>
+
+  <div>
+    <h4>Admin</h4>
+    <p id="adminEmail"></p>
+  </div>
+
+</div>
+
+  </div>
+
+  <!-- ORDERS SECTION -->
+
+<div class="orders-section" id="ordersSection">
+
+  <div class="section-header">
+
+    <h2>Orders Management</h2>
+
+    <a href="404.html"><button class="add-order-btn">
+      + Add Order
+    </button></a>
+
+  </div>
+
+  <div class="orders-grid">
+
+    <!-- ORDER CARD -->
+
+    <div class="order-card">
+
+      <div class="order-top">
+        <h3>#ORD1025</h3>
+
+        <span class="completed">
+          Completed
+        </span>
+      </div>
+
+      <p>
+        <strong>Customer:</strong>
+        Rahul
+      </p>
+
+      <p>
+        <strong>Items:</strong>
+        Fruits, Milk, Bread
+      </p>
+
+      <p>
+        <strong>Total:</strong>
+        ₹1,250
+      </p>
+
+      <a href="404.html"><button class="view-btn"> 
+        View Details
+      </button></a>
+
+    </div>
+
+    <!-- ORDER CARD -->
+
+    <div class="order-card">
+
+      <div class="order-top">
+        <h3>#ORD1026</h3>
+
+        <span class="pending">
+          Pending
+        </span>
+      </div>
+
+      <p>
+        <strong>Customer:</strong>
+        Anitha
+      </p>
+
+      <p>
+        <strong>Items:</strong>
+        Rice, Oil, Snacks
+      </p>
+
+      <p>
+        <strong>Total:</strong>
+        ₹980
+      </p>
+
+      <a><button class="view-btn">
+        View Details
+      </button></a>
+
+    </div>
+
+    <!-- ORDER CARD -->
+
+    <div class="order-card">
+
+      <div class="order-top">
+        <h3>#ORD1027</h3>
+
+        <span class="completed">
+          Completed
+        </span>
+      </div>
+
+      <p>
+        <strong>Customer:</strong>
+        John
+      </p>
+
+      <p>
+        <strong>Items:</strong>
+        Vegetables, Juice
+      </p>
+
+      <p>
+        <strong>Total:</strong>
+        ₹2,100
+      </p>
+
+      <a><button class="view-btn">
+        View Details
+      </button></a>
+
+    </div>
+
+  </div>
+
+</div>
+
+  <script src="admin.js"></script>
+
+</body>
+</html>

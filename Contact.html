@@ -1,0 +1,367 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Contact Us</title>
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="index.css">
+
+  <!-- Google Font -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+  <!-- Font Awesome -->
+  <link rel="stylesheet"
+  href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body>
+
+    <!-- ================= DOT LOADER ================= -->
+
+<div class="loader-wrapper">
+
+  <div class="dot-loader">
+
+    <!-- LOGO -->
+
+    <img src="Stackly-logo-Blue.webp" class="loader-logo">
+
+    <h1>STACKLY MART</h1>
+
+    <!-- DOTS -->
+
+    <div class="dots">
+
+      <span></span>
+      <span></span>
+      <span></span>
+
+    </div>
+
+    <p>Fresh Grocery Loading...</p>
+
+  </div>
+
+</div>
+
+  <!-- HEADER -->
+  <header class="header">
+
+    <div class="top-header">
+
+      <div class="logo">
+        <a href="index.html">
+            <img src="Stackly-logo-Blue.webp">
+        </a>
+      </div>
+
+      <div class="location-box" onclick="toggleLocation()">
+
+  <i class="fa-solid fa-location-dot"></i>
+
+  <div class="location-text">
+    <small>Deliver to</small>
+    <span id="selected-location">Select Location</span>
+  </div>
+
+  <i class="fa-solid fa-angle-down"></i>
+
+</div>
+
+<!-- DROPDOWN -->
+<div class="location-dropdown" id="locationDropdown">
+
+  <input type="text"
+         placeholder="Search location..."
+         onkeyup="filterLocation(this.value)">
+
+  <ul id="locationList">
+
+    <li onclick="setLocation('Chennai - Anna Nagar')">Chennai - Anna Nagar</li>
+    <li onclick="setLocation('Chennai - T Nagar')">Chennai - T Nagar</li>
+    <li onclick="setLocation('Chennai - Velachery')">Chennai - Velachery</li>
+    <li onclick="setLocation('Chennai - OMR')">Chennai - OMR</li>
+    <li onclick="setLocation('Chennai - Tambaram')">Chennai - Tambaram</li>
+
+  </ul>
+
+</div>
+
+      <div class="search-box">
+
+  <input type="text" id="searchInput" placeholder='Search for "cheese slices"'>
+
+  <a class="search-btn" onclick="handleSearch()">
+    <i class="fa-solid fa-magnifying-glass"></i>
+  </a>
+
+</div>
+
+<p id="searchError" class="error-msg"></p>
+
+      <div class="header-icons">
+
+        <div class="icon-box">
+          <a href="login.html"> 
+          <i class="fa-regular fa-user"></i></a>
+          <span>Login</span>
+        </div>
+
+        <div class="icon-box">
+          <a href="cart.html">
+          <i class="fa-solid fa-cart-shopping"></i></a>
+          <span>Cart</span>
+        </div>
+
+      </div>
+
+    </div>
+
+    <!-- MENU -->
+
+    <div class="hamburger" id="hamburger">
+  <i class="fa-solid fa-bars"></i>
+</div>
+
+<!-- OVERLAY -->
+<div class="menu-overlay" id="menuOverlay"></div>
+
+<!-- MOBILE MENU -->
+<div class="menu-bar" id="menuBar">
+
+  <!-- TOP -->
+  <div class="mobile-menu-top">
+
+    <div class="close-menu" id="closeMenu">
+      &times;
+    </div>
+
+  </div>
+
+  <!-- LINKS -->
+  <div class="menu">
+
+    <a href="index.html" class="active">
+      <i class="fa-solid fa-house"></i>
+      Home
+    </a>
+
+    <a href="vegetables.html">
+      <i class="fa-solid fa-carrot"></i>
+      Vegetables
+    </a>
+
+    <a href="fruits.html">
+      <i class="fa-solid fa-apple-whole"></i>
+      Fruits
+    </a>
+
+    <a href="dairy.html">
+      <i class="fa-solid fa-cheese"></i>
+      Dairy & Bread
+    </a>
+
+    <a href="meat.html">
+      <i class="fa-solid fa-drumstick-bite"></i>
+      Meat & Egg
+    </a>
+
+    <a href="snacks.html">
+      <i class="fa-solid fa-cookie-bite"></i>
+      Snacks & Drinks
+    </a>
+
+    <a href="electronics.html">
+      <i class="fa-solid fa-headphones"></i>
+      Electronics
+    </a>
+
+    <a href="cleaning.html">
+      <i class="fa-solid fa-pump-soap"></i>
+      Cleaning
+    </a>
+
+    <a href="fashion.html">
+      <i class="fa-solid fa-shirt"></i>
+      Fashion
+    </a>
+
+    <a href="about.html">
+      <i class="fa-solid fa-circle-info"></i>
+      About
+    </a>
+
+    <a href="Contact.html">
+      <i class="fa-solid fa-phone"></i>
+      Contact
+    </a>
+
+  </div>
+
+</div>
+
+
+  </header>
+
+  <section class="contact-hero scroll-animate">
+      <h1>Contact Us</h1>
+      <p>We’d love to hear from you. Reach out anytime!</p>
+    </section>
+
+    <!-- CONTACT CONTAINER -->
+    <section class="contact-container">
+
+      <!-- LEFT INFO -->
+      <div class="contact-info scroll-animate fade-left">
+
+        <h2>Get In Touch</h2>
+
+        <p>
+          Have questions about our products, delivery, or services?
+          Our support team is always ready to help you.
+        </p>
+
+        <div class="info-box">
+          <h4>📍 Address</h4>
+          <p>123 Fresh Market Street, Chennai, India</p>
+        </div>
+
+        <div class="info-box">
+          <h4>📞 Phone</h4>
+          <p>+91 98765 43210</p>
+        </div>
+
+        <div class="info-box">
+          <h4>📧 Email</h4>
+          <p>support@stackly.com</p>
+        </div>
+
+        <div class="info-box">
+          <h4>🕒 Working Hours</h4>
+          <p>Mon - Sat : 8:00 AM - 9:00 PM</p>
+        </div>
+
+      </div>
+
+      <!-- RIGHT FORM -->
+    <!-- RIGHT FORM -->
+<div class="contact-form scroll-animate fade-right">
+
+<form id="contactForm">
+
+  <div class="input-group">
+    <input type="text" id="name" placeholder="Your Name">
+    <small class="error"></small>
+  </div>
+
+  <div class="input-group">
+    <input type="email" id="email" placeholder="Your Email">
+    <small class="error"></small>
+  </div>
+
+  <div class="input-group">
+    <input type="text" id="subject" placeholder="Subject">
+    <small class="error"></small>
+  </div>
+
+  <div class="input-group">
+    <textarea id="message" rows="6" placeholder="Your Message"></textarea>
+    <small class="error"></small>
+  </div>
+
+  <button type="submit">Send Message</button>
+
+</form>
+
+</div>
+</section>
+    <!-- MAP SECTION -->
+    <section class="map-section scroll-animate">
+
+      <h2>Find Us</h2>
+
+      <iframe
+        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3916.206364260164!2d80.27071897480648!3d13.082680587243642!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3a5266f4b8d4d56f%3A0x5a3d7f9cbb18ce19!2sChennai!5e0!3m2!1sen!2sin!4v1716100000000!5m2!1sen!2sin"
+        allowfullscreen=""
+        loading="lazy">
+      </iframe>
+
+    </section>
+
+
+  <!-- ================= FOOTER ================= -->
+
+<footer class="footer">
+
+  <!-- TOP FOOTER -->
+
+  <div class="footer-top">
+
+    <!-- BRAND -->
+
+    <div class="footer-box">
+        <a href="index.html">
+            <img src="Stackly-logo-Blue.webp" class="footer-logo"></a>
+
+      <p>
+        Get groceries, fruits, vegetables and daily essentials
+        delivered to your doorstep in minutes.
+      </p>
+
+      <div class="social-icons">
+
+        <a href="404.html"><i class="fa-brands fa-facebook-f"></i></a>
+
+        <a href="404.html"><i class="fa-brands fa-instagram"></i></a>
+
+        <a href="404.html"><i class="fa-brands fa-x-twitter"></i></a>
+
+        <a href="404.html"><i class="fa-brands fa-linkedin-in"></i></a>
+
+      </div>
+
+    </div>
+
+    <!-- COMPANY -->
+
+    <div class="footer-box">
+
+      <h3>Categories</h3>
+
+      <a href="vegetables.html">Vegetables</a>
+      <a href="fruits.html">Fruits</a>
+      <a href="dairy.htm">Dairy & Bread</a>
+      <a href="meat.html">Meat & Egg</a>
+      <a href="snacks.html">Snacks & Drinks</a>
+      <a href="electronics.html">Electronics</a>
+      <a href="cleaning.html">Cleaning Essentials</a>
+      <a href="fashion.html">Fashion</a>
+      <a href="about.html">About Us</a>
+      <a href="Contact.html">Contact Us</a>
+
+
+    </div>
+
+    <!-- HELP -->
+
+    <div class="footer-box">
+
+      <h3>Help</h3>
+
+      <a href="404.html">Customer Support</a>
+      <a href="404.html">FAQs</a>
+      <a href="404.html">Terms & Conditions</a>
+      <a href="404.html">Privacy Policy</a>
+
+    </div>
+
+    <!-- CONTACT -->
+
+    
+
+</footer>
+  <script src="index.js"></script>
+
+</body>
+</html>

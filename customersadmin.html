@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Customer</title>
+
+  <link rel="stylesheet" href="admin.css">
+
+  <link rel="stylesheet"
+  href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+
+<body>
+
+<!-- SIDEBAR -->
+
+<div class="sidebar">
+
+    <div class="logo-img">
+        <a href="admin.html">
+            <img src="Stackly-logo-Blue.webp" alt="stackly">
+        </a>
+    </div>
+
+   
+
+  <ul>
+
+    <li>
+      <a href="admin.html">
+        <i class="fa-solid fa-chart-line"></i>
+        <span>Dashboard</span>
+      </a>
+    </li>
+
+    <li>
+      <a href="order.html">
+        <i class="fa-solid fa-basket-shopping"></i>
+        <span>Orders</span>
+      </a>
+    </li>
+
+    <li>
+      <a href="product.html">
+        <i class="fa-solid fa-box"></i>
+        <span>Products</span>
+      </a>
+    </li>
+
+    <li>
+      <a href="customersadmin.html">
+        <i class="fa-solid fa-users"></i>
+        <span>Customers</span>
+      </a>
+    </li>
+
+    <li>
+      <a href="analytics.html">
+        <i class="fa-solid fa-chart-pie"></i>
+        <span>Analytics</span>
+      </a>
+    </li>
+
+    <li>
+      <a href="index.html">
+        <i class="fa-solid fa-right-from-bracket"></i>
+        <span>Logout</span>
+      </a>
+    </li>
+
+  </ul>
+
+</div>
+
+<!-- MAIN -->
+
+<div class="main">
+
+  <!-- TOPBAR -->
+
+  <div class="topbar">
+
+    <h1>Admin Dashboard</h1>
+
+    <div class="admin-box">
+
+  <i class="fa-solid fa-user"></i>
+
+  <div>
+    <h4>Admin</h4>
+    <p id="adminEmail"></p>
+  </div>
+
+</div>
+
+  </div>
+
+  <!-- CUSTOMERS SECTION -->
+
+<div class="customers-section">
+
+  <!-- SECTION HEADER -->
+  <div class="section-header">
+    <h2>Customers Management</h2>
+
+    <button class="add-customer-btn" type="button">
+      + Add Customer
+    </button>
+  </div>
+
+  <!-- CUSTOMERS GRID -->
+  <div class="customers-grid" id="customersGrid">
+
+    <!-- CUSTOMER CARD -->
+    <div class="customer-card">
+
+      <div class="customer-top">
+
+        <div class="customer-icon">
+          <i class="fa-solid fa-user"></i>
+        </div>
+
+        <span class="customer-status active">
+          Active
+        </span>
+
+      </div>
+
+      <div class="customer-details">
+
+        <h3>Rahul Kumar</h3>
+        <p class="customer-email">rahul@gmail.com</p>
+
+        <div class="customer-info">
+          <span>
+            <i class="fa-solid fa-cart-shopping"></i>
+            12 Orders
+          </span>
+
+          <span>
+            <i class="fa-solid fa-indian-rupee-sign"></i>
+            ₹8,500
+          </span>
+        </div>
+
+      </div>
+
+      <div class="customer-actions">
+        <button class="customer-edit-btn" type="button">
+          <i class="fa-solid fa-pen"></i>
+          Edit
+        </button>
+
+        <button class="customer-delete-btn" type="button">
+          <i class="fa-solid fa-trash"></i>
+          Remove
+        </button>
+      </div>
+
+    </div>
+
+
+    <!-- CUSTOMER CARD -->
+    <div class="customer-card">
+
+      <div class="customer-top">
+
+        <div class="customer-icon">
+          <i class="fa-solid fa-user"></i>
+        </div>
+
+        <span class="customer-status inactive">
+          Inactive
+        </span>
+
+      </div>
+
+      <div class="customer-details">
+
+        <h3>Anitha Mary</h3>
+        <p class="customer-email">anitha@gmail.com</p>
+
+        <div class="customer-info">
+          <span>
+            <i class="fa-solid fa-cart-shopping"></i>
+            5 Orders
+          </span>
+
+          <span>
+            <i class="fa-solid fa-indian-rupee-sign"></i>
+            ₹3,200
+          </span>
+        </div>
+
+      </div>
+
+      <div class="customer-actions">
+        <button class="customer-edit-btn" type="button">
+          <i class="fa-solid fa-pen"></i>
+          Edit
+        </button>
+
+        <button class="customer-delete-btn" type="button">
+          <i class="fa-solid fa-trash"></i>
+          Remove
+        </button>
+      </div>
+
+    </div>
+
+
+    <!-- CUSTOMER CARD -->
+    <div class="customer-card">
+
+      <div class="customer-top">
+
+        <div class="customer-icon">
+          <i class="fa-solid fa-user"></i>
+        </div>
+
+        <span class="customer-status active">
+          Active
+        </span>
+
+      </div>
+
+      <div class="customer-details">
+
+        <h3>John Peter</h3>
+        <p class="customer-email">john@gmail.com</p>
+
+        <div class="customer-info">
+          <span>
+            <i class="fa-solid fa-cart-shopping"></i>
+            20 Orders
+          </span>
+
+          <span>
+            <i class="fa-solid fa-indian-rupee-sign"></i>
+            ₹15,700
+          </span>
+        </div>
+
+      </div>
+
+      <div class="customer-actions">
+        <button class="customer-edit-btn" type="button">
+          <i class="fa-solid fa-pen"></i>
+          Edit
+        </button>
+
+        <button class="customer-delete-btn" type="button">
+          <i class="fa-solid fa-trash"></i>
+          Remove
+        </button>
+      </div>
+
+    </div>
+
+  </div>
+</div>
+
+
+<script src="admin.js"></script>
+
+</body>
+</html>

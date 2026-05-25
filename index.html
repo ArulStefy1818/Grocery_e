@@ -1,0 +1,1765 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Stackly Mart</title>
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="index.css">
+
+  <!-- Google Font -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+  <!-- Font Awesome -->
+  <link rel="stylesheet"
+  href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body>
+
+    <!-- ================= DOT LOADER ================= -->
+
+<div class="loader-wrapper">
+
+  <div class="dot-loader">
+
+    <!-- LOGO -->
+
+    <img src="Stackly-logo-Blue.webp" class="loader-logo">
+
+    <h1>STACKLY MART</h1>
+
+    <!-- DOTS -->
+
+    <div class="dots">
+
+      <span></span>
+      <span></span>
+      <span></span>
+
+    </div>
+
+    <p>Fresh Grocery Loading...</p>
+
+  </div>
+
+</div>
+
+  <!-- HEADER -->
+  <header class="header">
+
+    <div class="top-header">
+
+      <div class="logo">
+        <a href="index.html">
+            <img src="Stackly-logo-Blue.webp">
+        </a>
+      </div>
+
+      <div class="location-box" onclick="toggleLocation()">
+
+  <i class="fa-solid fa-location-dot"></i>
+
+  <div class="location-text">
+    <small>Deliver to</small>
+    <span id="selected-location">Select Location</span>
+  </div>
+
+  <i class="fa-solid fa-angle-down"></i>
+
+</div>
+
+<!-- DROPDOWN -->
+<div class="location-dropdown" id="locationDropdown">
+
+  <input type="text"
+         placeholder="Search location..."
+         onkeyup="filterLocation(this.value)">
+
+  <ul id="locationList">
+
+    <li onclick="setLocation('Chennai - Anna Nagar')">Chennai - Anna Nagar</li>
+    <li onclick="setLocation('Chennai - T Nagar')">Chennai - T Nagar</li>
+    <li onclick="setLocation('Chennai - Velachery')">Chennai - Velachery</li>
+    <li onclick="setLocation('Chennai - OMR')">Chennai - OMR</li>
+    <li onclick="setLocation('Chennai - Tambaram')">Chennai - Tambaram</li>
+
+  </ul>
+
+</div>
+
+      <div class="search-box">
+
+  <input type="text" id="searchInput" placeholder='Search for "cheese slices"'>
+
+  <a class="search-btn" onclick="handleSearch()">
+    <i class="fa-solid fa-magnifying-glass"></i>
+  </a>
+
+</div>
+
+<p id="searchError" class="error-msg"></p>
+
+      <div class="header-icons">
+
+        <div class="icon-box">
+          <a href="login.html"> 
+          <i class="fa-regular fa-user"></i></a>
+          <span>Login</span>
+        </div>
+
+        <div class="icon-box">
+          <a href="cart.html">
+          <i class="fa-solid fa-cart-shopping"></i></a>
+          <span>Cart</span>
+        </div>
+
+      </div>
+
+    </div>
+
+    <!-- MENU -->
+
+    <!-- HAMBURGER -->
+<!-- HAMBURGER -->
+<div class="hamburger" id="hamburger">
+  <i class="fa-solid fa-bars"></i>
+</div>
+
+<!-- OVERLAY -->
+<div class="menu-overlay" id="menuOverlay"></div>
+
+<!-- MOBILE MENU -->
+<div class="menu-bar" id="menuBar">
+
+  <!-- TOP -->
+  <div class="mobile-menu-top">
+
+    <div class="close-menu" id="closeMenu">
+      &times;
+    </div>
+
+  </div>
+
+  <!-- LINKS -->
+  <div class="menu">
+
+    <a href="index.html" class="active">
+      <i class="fa-solid fa-house"></i>
+      Home
+    </a>
+
+    <a href="vegetables.html">
+      <i class="fa-solid fa-carrot"></i>
+      Vegetables
+    </a>
+
+    <a href="fruits.html">
+      <i class="fa-solid fa-apple-whole"></i>
+      Fruits
+    </a>
+
+    <a href="dairy.html">
+      <i class="fa-solid fa-cheese"></i>
+      Dairy & Bread
+    </a>
+
+    <a href="meat.html">
+      <i class="fa-solid fa-drumstick-bite"></i>
+      Meat & Egg
+    </a>
+
+    <a href="snacks.html">
+      <i class="fa-solid fa-cookie-bite"></i>
+      Snacks & Drinks
+    </a>
+
+    <a href="electronics.html">
+      <i class="fa-solid fa-headphones"></i>
+      Electronics
+    </a>
+
+    <a href="cleaning.html">
+      <i class="fa-solid fa-pump-soap"></i>
+      Cleaning
+    </a>
+
+    <a href="fashion.html">
+      <i class="fa-solid fa-shirt"></i>
+      Fashion
+    </a>
+
+    <a href="about.html">
+      <i class="fa-solid fa-circle-info"></i>
+      About
+    </a>
+
+    <a href="Contact.html">
+      <i class="fa-solid fa-phone"></i>
+      Contact
+    </a>
+
+  </div>
+
+</div>
+
+  </header>
+
+
+
+  <!-- HERO -->
+
+  <section class="hero">
+
+    <div class="banner">
+      <img src="photo.webp">
+
+      <div class="banner-content">
+        <h1>Fresh Grocery</h1>
+        <p>Get vegetables and fruits delivered in minutes.</p>
+      </div>
+    </div>
+
+    <div class="banner">
+      <img src="daily deals.webp">
+
+      <div class="banner-content">
+        <h1>Daily Deals</h1>
+        <p>Save more on snacks and breakfast items.</p>
+      </div>
+    </div>
+
+  </section>
+
+  <!-- PRODUCTS -->
+
+  <section class="categories">
+
+  <h2 class="reveal">Shop by Categories</h2>
+
+  <div class="grid">
+
+    <div class="card reveal">
+      <a href="fruits.html">
+      <img src="E101A9DX.webp" alt="Fruits"> 
+      <h3>Fruits</h3></a>
+    </div>
+
+    <div class="card reveal">
+      <a href="vegetables.html">
+      <img src="E114J9YX.webp" alt="Vegetables">
+      <h3>Vegetables</h3></a>
+    </div>
+
+    <div class="card reveal">
+      <a href="dairy.html">
+      <img src="bread.webp" alt="Dairy">
+      <h3>Dairy & Bread</h3></a>
+    </div>
+
+    <div class="card reveal">
+      <a href="atta.html">
+      <img src="atta.webp" alt="atta">
+      <h3>Atta & Dal</h3></a>
+    </div>
+
+
+    <div class="card reveal">
+      <a href="snacks.html">
+      <img src="snacks.webp" alt="Snacks">
+      <h3>Snacks</h3></a>
+    </div>
+
+    <div class="card reveal">
+      <a href="Rice.html">
+      <img src="E101M30J.webp" alt="Beverages">
+      <h3>Rice</h3></a>
+    </div>
+
+    <div class="card reveal">
+      <a href="meat.html">
+      <img src="E10HSBG6.webp" alt="Meat">
+      <h3>Meat</h3></a>
+    </div>
+
+    <div class="card reveal">
+      <a href="meat.html">
+      <img src="frozen food.webp" alt="Frozen Foods">
+      <h3>Frozen</h3></a>
+    </div>
+
+    <div class="card reveal">
+      <a href="spices.html">
+      <img src="spiced img.webp" alt="spices">
+      <h3>Spices</h3>
+    </div></a>
+
+    <div class="card reveal">
+      <a href="cleaning.html">
+      <img src="essential.webp" alt="essential">
+      <h3>Cleaning Essential</h3></a>
+    </div>
+
+  </div>
+
+</section>
+
+   <!-- ================= PRODUCTS SECTION ================= -->
+
+<section class="products-section">
+
+  <div class="title-row">
+  <h2 class="section-title">Vegetables</h2>
+  <a href="vegetables.html" class="see-all">See All</a>
+</div>
+
+
+  <!-- 8 ITEMS IN ONE ROW -->
+
+  <div class="products-grid">
+
+    <!-- PRODUCT 1 -->
+
+    <div class="product-card">
+
+      <div class="product-image">
+        <img src="Tomato.webp">
+      </div>
+
+      <button class="add-cart-btn" onclick="addToCart('Tomato', 50, 'Tomato.webp')">ADD</button>
+
+      <div class="qty-box hidden">
+        <button class="minus"onclick="decreaseQty('Tomato')">−</button>
+        <span class="qty">1</span>
+        <button class="plus" onclick="increaseQty('Tomato')">+</button>
+      </div>
+
+      <div class="price-row">
+        <span class="price">₹50</span>
+      </div>
+
+      <div class="offer">₹10 OFF</div>
+
+      <h3>Tomato</h3>
+
+      <p>1 kg</p>
+
+    </div>
+
+    <!-- PRODUCT 2 -->
+
+    <div class="product-card">
+
+      <div class="product-image">
+        <img src="Onion.webp">
+      </div>
+
+      <button class="add-cart-btn" onclick="addToCart('Onion', 50, 'Onion.webp')">ADD</button>
+
+      <div class="qty-box hidden">
+        <button class="minus"onclick="decreaseQty('Onion')">−</button>
+        <span class="qty">1</span>
+        <button class="plus"onclick="increaseQty('Onion')">+</button>
+      </div>
+
+      <div class="price-row">
+        <span class="price">₹30</span>
+      </div>
+
+      <div class="offer">₹6 OFF</div>
+
+      <h3>Onion</h3>
+
+      <p>1 kg</p>
+
+    </div>
+
+    <!-- PRODUCT 3 -->
+
+    <div class="product-card">
+
+      <div class="product-image">
+        <img src="Cauliflower.webp">
+      </div>
+
+      <button class="add-cart-btn" onclick="addToCart('Cauliflower', 60, 'Cauliflower.webp')">ADD</button>
+
+      <div class="qty-box hidden">
+        <button class="minus"onclick="decreaseQty('Cauliflower')">−</button>
+        <span class="qty">1</span>
+        <button class="plus"onclick="increaseQty('Cauliflower')">+</button>
+      </div>
+
+      <div class="price-row">
+        <span class="price">₹60</span>
+      </div>
+
+      <div class="offer">₹31 OFF</div>
+
+      <h3>Cauliflower</h3>
+
+      <p>1 pc</p>
+
+    </div>
+
+    <!-- PRODUCT 4 -->
+
+    <div class="product-card">
+
+      <div class="product-image">
+        <img src="Carrot.webp">
+      </div>
+
+      <button class="add-cart-btn" onclick="addToCart('Carrot', 45, 'Carrot.webp')">ADD</button>
+
+      <div class="qty-box hidden">
+        <button class="minus" onclick="decreaseQty('Carrot')">−</button>
+        <span class="qty">1</span>
+        <button class="plus"onclick="increaseQty('Carrot')">+</button>
+      </div>
+
+      <div class="price-row">
+        <span class="price">₹45</span>
+      </div>
+
+      <div class="offer">₹14 OFF</div>
+
+      <h3>Carrot</h3>
+
+      <p>500 g</p>
+
+    </div>
+
+    <!-- PRODUCT 5 -->
+
+    <div class="product-card">
+
+      <div class="product-image">
+        <img src="Beetroot.webp">
+      </div>
+
+      <button class="add-cart-btn" onclick="addToCart('Beetroot', 30, 'Beetroot.webp')">ADD</button>
+
+      <div class="qty-box hidden">
+        <button class="minus"onclick="decreaseQty('Beetroot')">−</button>
+        <span class="qty">1</span>
+        <button class="plus"onclick="increaseQty('Beetroot')">+</button>
+      </div>
+
+      <div class="price-row">
+        <span class="price">₹30</span>
+      </div>
+
+      <div class="offer">₹10 OFF</div>
+
+      <h3>Beetroot</h3>
+
+      <p>500 g</p>
+
+    </div>
+
+    <!-- PRODUCT 6 -->
+
+    <div class="product-card">
+
+      <div class="product-image">
+        <img src="Lady-Finger.webp">
+      </div>
+
+      <button class="add-cart-btn" onclick="addToCart('Lady Finger', 25, 'Lady-Finger.webp')">ADD</button>
+
+      <div class="qty-box hidden">
+        <button class="minus"onclick="decreaseQty('Lady Finger')">−</button>
+        <span class="qty">1</span>
+        <button class="plus"onclick="increaseQty('Lady Finger')">+</button>
+      </div>
+
+      <div class="price-row">
+        <span class="price">₹25</span>
+      </div>
+
+      <div class="offer">₹6 OFF</div>
+
+      <h3>Lady Finger</h3>
+
+      <p>500 g</p>
+
+    </div>
+
+  </div>
+
+</section>
+
+
+<section class="products-section">
+
+  <div class="title-row">
+  <h2 class="section-title">Dairy & Bread</h2>
+  <a href="#" class="see-all">See All</a>
+</div>
+
+
+  <!-- 8 ITEMS IN ONE ROW -->
+
+  <div class="products-grid">
+
+    <!-- PRODUCT 1 -->
+
+    <div class="product-card">
+
+      <div class="product-image">
+        <img src="Milk-Pouch.webp">
+      </div>
+
+      <button class="add-cart-btn" onclick="addToCart('Milk', 24, 'Milk-Pouch.webp')">ADD</button>
+
+      <div class="qty-box hidden">
+        <button class="minus"onclick="decreaseQty('Milk')">−</button>
+        <span class="qty">1</span>
+        <button class="plus"onclick="increaseQty('Milk')">+</button>
+      </div>
+
+      <div class="price-row">
+        <span class="price">₹24</span>
+      </div>
+
+      <div class="offer">₹10 OFF</div>
+
+      <h3>Milk</h3>
+
+      <p>500 ml</p>
+
+    </div>
+
+    <!-- PRODUCT 2 -->
+
+    <div class="product-card">
+
+      <div class="product-image">
+        <img src="Fresh-Milk-Pouch.webp">
+      </div>
+
+      <button class="add-cart-btn" onclick="addToCart('Fresh Milk', 30, 'Fresh-Milk-Pouch.webp')">ADD</button>
+
+      <div class="qty-box hidden">
+        <button class="minus"onclick="decreaseQty('Fresh Milk')">−</button>
+        <span class="qty">1</span>
+        <button class="plus"onclick="increaseQty('Fresh Milk')">+</button>
+      </div>
+
+      <div class="price-row">
+        <span class="price">₹30</span>
+      </div>
+
+      <div class="offer">₹6 OFF</div>
+
+      <h3>Fresh Milk</h3>
+
+      <p>500 ml</p>
+
+    </div>
+
+    <!-- PRODUCT 3 -->
+
+    <div class="product-card">
+
+      <div class="product-image">
+        <img src="White-Bread.webp">
+      </div>
+
+      <button class="add-cart-btn" onclick="addToCart('Milk Bread', 45, 'White-Bread.webp')">ADD</button>
+
+      <div class="qty-box hidden">
+        <button class="minus"onclick="decreaseQty('Milk Bread')">−</button>
+        <span class="qty">1</span>
+        <button class="plus"onclick="increaseQty('Milk Bread')">+</button>
+      </div>
+
+      <div class="price-row">
+        <span class="price">₹45</span>
+      </div>
+
+      <div class="offer">₹15 OFF</div>
+
+      <h3>Milk Bread</h3>
+
+      <p>4 g</p>
+
+    </div>
+
+    <!-- PRODUCT 4 -->
+
+    <div class="product-card">
+
+      <div class="product-image">
+        <img src="Paneer.webp">
+      </div>
+
+      <button class="add-cart-btn" onclick="addToCart('Paneer', 150, 'Paneer.webp')">ADD</button>
+
+      <div class="qty-box hidden">
+        <button class="minus"onclick="decreaseQty('Paneer')">−</button>
+        <span class="qty">1</span>
+        <button class="plus"onclick="increaseQty('Paneer')">+</button>
+      </div>
+
+      <div class="price-row">
+        <span class="price">₹150</span>
+      </div>
+
+      <div class="offer">₹14 OFF</div>
+
+      <h3>Paneer</h3>
+
+      <p>500 g</p>
+
+    </div>
+
+    <!-- PRODUCT 5 -->
+
+    <div class="product-card">
+
+      <div class="product-image">
+        <img src="Cheese.webp">
+      </div>
+
+      <button class="add-cart-btn" onclick="addToCart('Cheese', 80, 'Cheese.webp')">ADD</button>
+
+      <div class="qty-box hidden">
+        <button class="minus"onclick="decreaseQty('Cheese')">−</button>
+        <span class="qty">1</span>
+        <button class="plus"onclick="increaseQty('Cheese')">+</button>
+      </div>
+
+      <div class="price-row">
+        <span class="price">₹80</span>
+      </div>
+
+      <div class="offer">₹10 OFF</div>
+
+      <h3>Cheese</h3>
+
+      <p>500 g</p>
+
+    </div>
+
+    <!-- PRODUCT 6 -->
+
+    <div class="product-card">
+
+      <div class="product-image">
+        <img src="Butter.webp">
+      </div>
+
+      <button class="add-cart-btn" onclick="addToCart('Butter', 60, 'Butter.webp')">ADD</button>
+
+      <div class="qty-box hidden">
+        <button class="minus"onclick="decreaseQty('Butter')">−</button>
+        <span class="qty">1</span>
+        <button class="plus"onclick="increaseQty('Butter')">+</button>
+      </div>
+
+      <div class="price-row">
+        <span class="price">₹60</span>
+      </div>
+
+      <div class="offer">₹6 OFF</div>
+
+      <h3>Butter</h3>
+
+      <p>500 g</p>
+
+    </div>
+
+  </div>
+
+</section>
+
+<section class="products-section">
+
+  <div class="title-row">
+  <h2 class="section-title">Fruits</h2>
+  <a href="fruits.html" class="see-all">See All</a>
+</div>
+
+
+  <!-- 8 ITEMS IN ONE ROW -->
+
+  <div class="products-grid">
+
+    <!-- PRODUCT 1 -->
+
+    <div class="product-card">
+
+      <div class="product-image">
+        <img src="Snacky-Apple.webp">
+      </div>
+
+      <button class="add-cart-btn" onclick="addToCart('Apple', 150, 'Snacky-Apple.webp')">ADD</button>
+
+      <div class="qty-box hidden">
+        <button class="minus"onclick="decreaseQty('Apple')">−</button>
+        <span class="qty">1</span>
+        <button class="plus"onclick="increaseQty('Apple')">+</button>
+      </div>
+
+      <div class="price-row">
+        <span class="price">₹200</span>
+      </div>
+
+      <div class="offer">₹10 OFF</div>
+
+      <h3>Apple</h3>
+
+      <p>1 kg</p>
+
+    </div>
+
+    <!-- PRODUCT 2 -->
+
+    <div class="product-card">
+
+      <div class="product-image">
+        <img src="Baby-Orange.webp">
+      </div>
+
+      <button class="add-cart-btn" onclick="addToCart('Baby Orange', 150, 'Baby-Orange.webp')">ADD</button>
+
+      <div class="qty-box hidden">
+        <button class="minus"onclick="decreaseQty('Baby Orange')">−</button>
+        <span class="qty">1</span>
+        <button class="plus"onclick="increaseQty('Baby Orange')">+</button>
+      </div>
+
+      <div class="price-row">
+        <span class="price">₹150</span>
+      </div>
+
+      <div class="offer">₹6 OFF</div>
+
+      <h3>Baby Orange</h3>
+
+      <p>1 kg</p>
+
+    </div>
+
+    <!-- PRODUCT 3 -->
+
+    <div class="product-card">
+
+      <div class="product-image">
+        <img src="Banana.webp">
+      </div>
+
+      <button class="add-cart-btn" onclick="addToCart('Banana', 60, 'Banana.webp')">ADD</button>
+
+      <div class="qty-box hidden">
+        <button class="minus"onclick="decreaseQty('Banana')">−</button>
+        <span class="qty">1</span>
+        <button class="plus"onclick="increaseQty('Banana')">+</button>
+      </div>
+
+      <div class="price-row">
+        <span class="price">₹60</span>
+      </div>
+
+      <div class="offer">₹15 OFF</div>
+
+      <h3>Banana</h3>
+
+      <p>4 pc</p>
+
+    </div>
+
+    <!-- PRODUCT 4 -->
+
+    <div class="product-card">
+
+      <div class="product-image">
+        <img src="Pomegranate.webp">
+      </div>
+
+      <button class="add-cart-btn" onclick="addToCart('Pomegranate', 259, 'Pomegranate.webp')">ADD</button>
+
+      <div class="qty-box hidden">
+        <button class="minus"onclick="decreaseQty('Pomegranate')">−</button>
+        <span class="qty">1</span>
+        <button class="plus"onclick="increaseQty('Pomegranate')">+</button>
+      </div>
+
+      <div class="price-row">
+        <span class="price">₹259</span>
+      </div>
+
+      <div class="offer">₹14 OFF</div>
+
+      <h3>Pomegranate</h3>
+
+      <p>1 kg</p>
+
+    </div>
+
+    <!-- PRODUCT 5 -->
+
+    <div class="product-card">
+
+      <div class="product-image">
+        <img src="Mango.webp">
+      </div>
+
+      <button class="add-cart-btn" onclick="addToCart('Mango', 80, 'Mango.webp')">ADD</button>
+
+      <div class="qty-box hidden">
+        <button class="minus"onclick="decreaseQty('Mango')">−</button>
+        <span class="qty">1</span>
+        <button class="plus"onclick="increaseQty('Mango')">+</button>
+      </div>
+
+      <div class="price-row">
+        <span class="price">₹80</span>
+      </div>
+
+      <div class="offer">₹10 OFF</div>
+
+      <h3>Mango</h3>
+
+      <p>2 pc</p>
+
+    </div>
+
+    <!-- PRODUCT 6 -->
+
+    <div class="product-card">
+
+      <div class="product-image">
+        <img src="Watermelon.webp">
+      </div>
+
+      <button class="add-cart-btn" onclick="addToCart('Watermelon', 80, 'Watermelon.webp')">ADD</button>
+
+      <div class="qty-box hidden">
+        <button class="minus"onclick="decreaseQty('Watermelon')">−</button>
+        <span class="qty">1</span>
+        <button class="plus"onclick="increaseQty('Watermelon')">+</button>
+      </div>
+
+      <div class="price-row">
+        <span class="price">₹80</span>
+      </div>
+
+      <div class="offer">₹6 OFF</div>
+
+      <h3>Watermelon</h3>
+
+      <p>1 pc</p>
+
+    </div>
+
+
+  </div>
+
+</section>
+
+
+<section class="products-section">
+
+  <div class="title-row">
+  <h2 class="section-title">Meat & Egg</h2>
+  <a href="meat.html" class="see-all">See All</a>
+</div>
+
+
+  <!-- 8 ITEMS IN ONE ROW -->
+
+  <div class="products-grid">
+
+    <!-- PRODUCT 1 -->
+
+    <div class="product-card">
+
+      <div class="product-image">
+        <img src="White-Eggs.webp">
+      </div>
+
+      <button class="add-cart-btn" onclick="addToCart('Egg', 180, 'White-Eggs.webp')">ADD</button>
+
+      <div class="qty-box hidden">
+        <button class="minus"onclick="decreaseQty('Egg')">−</button>
+        <span class="qty">1</span>
+        <button class="plus"onclick="increaseQty('Egg')">+</button>
+      </div>
+
+      <div class="price-row">
+        <span class="price">₹180</span>
+      </div>
+
+      <div class="offer">₹10 OFF</div>
+
+      <h3>Egg</h3>
+
+      <p>12 pc</p>
+
+    </div>
+
+    <!-- PRODUCT 2 -->
+
+    <div class="product-card">
+
+      <div class="product-image">
+        <img src="Chicken.webp">
+      </div>
+
+      <button class="add-cart-btn" onclick="addToCart('Chicken Without Skin', 118, 'Chicken.webp')">ADD</button>
+
+      <div class="qty-box hidden">
+        <button class="minus"onclick="decreaseQty('Chicken Without Skin')">−</button>
+        <span class="qty">1</span>
+        <button class="plus"onclick="increaseQty('Chicken Without Skin')">+</button>
+      </div>
+
+      <div class="price-row">
+        <span class="price">₹118</span>
+      </div>
+
+      <div class="offer">₹6 OFF</div>
+
+      <h3>Chicken Without Skin</h3>
+
+      <p>500 g</p>
+
+    </div>
+
+    <!-- PRODUCT 3 -->
+
+    <div class="product-card">
+
+      <div class="product-image">
+        <img src="fish.webp">
+      </div>
+
+      <button class="add-cart-btn" onclick="addToCart('Fresh Fish', 200, 'fish.webp')">ADD</button>
+
+      <div class="qty-box hidden">
+        <button class="minus"onclick="decreaseQty('Fresh Fish')">−</button>
+        <span class="qty">1</span>
+        <button class="plus"onclick="increaseQty('Fresh Fish')">+</button>
+      </div>
+
+      <div class="price-row">
+        <span class="price">₹200</span>
+      </div>
+
+      <div class="offer">₹15 OFF</div>
+
+      <h3>Fresh Fish</h3>
+
+      <p>500 g</p>
+
+    </div>
+
+    <!-- PRODUCT 4 -->
+
+    <div class="product-card">
+
+      <div class="product-image">
+        <img src="Mutton.webp">
+      </div>
+
+      <button class="add-cart-btn"onclick="addToCart('Mutton', 340, 'Mutton.webp')">ADD</button>
+
+      <div class="qty-box hidden">
+        <button class="minus"onclick="decreaseQty('Mutton')">−</button>
+        <span class="qty">1</span>
+        <button class="plus"onclick="increaseQty('Mutton')">+</button>
+      </div>
+
+      <div class="price-row">
+        <span class="price">₹340</span>
+      </div>
+
+      <div class="offer">₹14 OFF</div>
+
+      <h3>Mutton</h3>
+
+      <p>250 g</p>
+
+    </div>
+
+    <!-- PRODUCT 5 -->
+
+    <div class="product-card">
+
+      <div class="product-image">
+        <img src="Chicken-Breast-Boneless.webp">
+      </div>
+
+      <button class="add-cart-btn"onclick="addToCart('Chicken Breast Boneless', 179, 
+      'Chicken-Breast-Boneless.webp')">ADD</button>
+
+      <div class="qty-box hidden">
+        <button class="minus"onclick="decreaseQty('Chicken Breast Boneless')">−</button>
+        <span class="qty">1</span>
+        <button class="plus"onclick="increaseQty('Chicken Breast Boneless')">+</button>
+      </div>
+
+      <div class="price-row">
+        <span class="price">₹170</span>
+      </div>
+
+      <div class="offer">₹10 OFF</div>
+
+      <h3>Chicken Breast Boneless</h3>
+
+      <p>500 g</p>
+
+    </div>
+
+    <!-- PRODUCT 6 -->
+
+    <div class="product-card">
+
+      <div class="product-image">
+        <img src="Fresh-White-Eggs.webp">
+      </div>
+
+      <button class="add-cart-btn" onclick="addToCart('Egg', 230, 'Fresh-White-Eggs.webp')">ADD</button>
+
+      <div class="qty-box hidden">
+        <button class="minus"onclick="decreaseQty('Egg')">−</button>
+        <span class="qty">1</span>
+        <button class="plus"onclick="increaseQty('Egg')">+</button>
+      </div>
+
+      <div class="price-row">
+        <span class="price">₹230</span>
+      </div>
+
+      <div class="offer">₹10 OFF</div>
+
+      <h3>Egg</h3>
+
+      <p>30 pc</p>
+
+    </div>
+
+
+  </div>
+
+</section>
+
+<section class="products-section">
+
+  <div class="title-row">
+  <h2 class="section-title">Cleaning Essentials</h2>
+  <a href="cleaning.html" class="see-all">See All</a>
+</div>
+
+
+  <!-- 8 ITEMS IN ONE ROW -->
+
+  <div class="products-grid">
+
+    <!-- PRODUCT 1 -->
+
+    <div class="product-card">
+
+      <div class="product-image">
+        <img src="Rin-Matic.webp">
+      </div>
+
+      <button class="add-cart-btn" onclick="addToCart('Rin Liquid', 120, 'Rin-Matic.webp')">ADD</button>
+
+      <div class="qty-box hidden">
+        <button class="minus"onclick="decreaseQty('Rin Liquid')">−</button>
+        <span class="qty">1</span>
+        <button class="plus"onclick="increaseQty('Rin Liquid')">+</button>
+      </div>
+
+      <div class="price-row">
+        <span class="price">₹120</span>
+      </div>
+
+      <div class="offer">₹10 OFF</div>
+
+      <h3>Rin Liquid</h3>
+
+      <p>1 L</p>
+
+    </div>
+
+    <!-- PRODUCT 2 -->
+
+    <div class="product-card">
+
+      <div class="product-image">
+        <img src="Fab-Front-Load-Liquid.webp">
+      </div>
+
+      <button class="add-cart-btn"onclick="addToCart('Fab Liquid', 80, 'Fab-Front-Load-Liquid.webp')">ADD</button>
+
+      <div class="qty-box hidden">
+        <button class="minus"onclick="decreaseQty('Fab Liquid')">−</button>
+        <span class="qty">1</span>
+        <button class="plus"onclick="increaseQty('Fab Liquid')">+</button>
+      </div>
+
+      <div class="price-row">
+        <span class="price">₹80</span>
+      </div>
+
+      <div class="offer">₹6 OFF</div>
+
+      <h3>Fab Liquid</h3>
+
+      <p>1 L</p>
+
+    </div>
+
+    <!-- PRODUCT 3 -->
+
+    <div class="product-card">
+
+      <div class="product-image">
+        <img src="Comfort.webp">
+      </div>
+
+      <button class="add-cart-btn"onclick="addToCart('Comfort Morning Fresh', 150, 'Comfort.webp')">ADD</button>
+
+      <div class="qty-box hidden">
+        <button class="minus"onclick="decreaseQty('Comfort Morning Fresh')">−</button>
+        <span class="qty">1</span>
+        <button class="plus"onclick="increaseQty('Comfort Morning Fresh')">+</button>
+      </div>
+
+      <div class="price-row">
+        <span class="price">₹120</span>
+      </div>
+
+      <div class="offer">₹15 OFF</div>
+
+      <h3>Comfort Morning Fresh</h3>
+
+      <p>500 ml</p>
+
+    </div>
+
+    <!-- PRODUCT 4 -->
+
+    <div class="product-card">
+
+      <div class="product-image">
+        <img src="Tide-Detergent-Powder.webp">
+      </div>
+
+      <button class="add-cart-btn" onclick="addToCart('Tide Detergent Powder', 130, 'Tide-Detergent-Powder.webp')">ADD</button>
+
+      <div class="qty-box hidden">
+        <button class="minus"onclick="decreaseQty('Tide Detergent Powder')">−</button>
+        <span class="qty">1</span>
+        <button class="plus"onclick="increaseQty('Tide Detergent Powder')">+</button>
+      </div>
+
+      <div class="price-row">
+        <span class="price">₹130</span>
+      </div>
+
+      <div class="offer">₹8 OFF</div>
+
+      <h3>Tide Detergent Powder</h3>
+
+      <p>1 kg</p>
+
+    </div>
+
+    <!-- PRODUCT 5 -->
+
+    <div class="product-card">
+
+      <div class="product-image">
+        <img src="Vim-Lemon-Dishwash-Liquid-Gel.webp">
+      </div>
+
+      <button class="add-cart-btn"onclick="addToCart('Vim Dishwash Liquid', 126, 'Vim-Lemon-Dishwash-Liquid.webp')">ADD</button>
+
+      <div class="qty-box hidden">
+        <button class="minus"onclick="decreaseQty('Vim Dishwash Liquid')">−</button>
+        <span class="qty">1</span>
+        <button class="plus"onclick="increaseQty('Vim Dishwash Liquid')">+</button>
+      </div>
+
+      <div class="price-row">
+        <span class="price">₹126</span>
+      </div>
+
+      <div class="offer">₹20 OFF</div>
+
+      <h3>Vim Dishwash Liquid - Lemon</h3>
+
+      <p>500 ml</p>
+
+    </div>
+
+    <!-- PRODUCT 6 -->
+
+    <div class="product-card">
+
+      <div class="product-image">
+        <img src="Odonil-Floral-Valley-Gel-Pocket.webp">
+      </div>
+
+      <button class="add-cart-btn"onclick="addToCart('Odonil', 47, 'Odonil-Floral-Valley-Gel-Pocket.webp')">ADD</button>
+
+      <div class="qty-box hidden">
+        <button class="minus"onclick="decreaseQty('Odonil')">−</button>
+        <span class="qty">1</span>
+        <button class="plus"onclick="increaseQty('Odonil')">+</button>
+      </div>
+
+      <div class="price-row">
+        <span class="price">₹47</span>
+      </div>
+
+      <div class="offer">₹12 OFF</div>
+
+      <h3>Odonil</h3>
+
+      <p>10 g</p>
+
+    </div>
+
+
+  </div>
+
+</section>
+
+
+<section class="products-section">
+
+  <div class="title-row">
+  <h2 class="section-title">Snacks & Drinks</h2>
+  <a href="snacks.html" class="see-all">See All</a>
+</div>
+
+
+  <!-- 8 ITEMS IN ONE ROW -->
+
+  <div class="products-grid">
+
+    <!-- PRODUCT 1 -->
+
+    <div class="product-card">
+
+      <div class="product-image">
+        <img src="Bingo.webp">
+      </div>
+
+      <button class="add-cart-btn" onclick="addToCart('Bingo', 17, 'Bingo.webp')">ADD</button>
+
+      <div class="qty-box hidden">
+        <button class="minus"onclick="decreaseQty('Bingo')">−</button>
+        <span class="qty">1</span>
+        <button class="plus"onclick="increaseQty('Bingo')">+</button>
+      </div>
+
+      <div class="price-row">
+        <span class="price">₹17</span>
+      </div>
+
+      <div class="offer">₹3 OFF</div>
+
+      <h3>Bingo</h3>
+
+      <p>43 g</p>
+
+    </div>
+
+    <!-- PRODUCT 2 -->
+
+    <div class="product-card">
+
+      <div class="product-image">
+        <img src="Lay-s-Potato-Chips.webp">
+      </div>
+
+      <button class="add-cart-btn"onclick="addToCart('Lay-s Potato Chips', 23, 'Lay-s-Potato-Chips.webp')">ADD</button>
+
+      <div class="qty-box hidden">
+        <button class="minus"onclick="decreaseQty('Lay-s Potato Chips')">−</button>
+        <span class="qty">1</span>
+        <button class="plus"onclick="increaseQty('Lay-s Potato Chips')">+</button>
+      </div>
+
+      <div class="price-row">
+        <span class="price">₹23</span>
+      </div>
+
+      <div class="offer">₹2 OFF</div>
+
+      <h3>Lay-s Potato Chips</h3>
+
+      <p>50 g</p>
+
+    </div>
+
+    <!-- PRODUCT 3 -->
+
+    <div class="product-card">
+
+      <div class="product-image">
+        <img src="Kurkure-Snacks.webp">
+      </div>
+
+      <button class="add-cart-btn"onclick="addToCart('KurKure', 18, 'Kurkure-Snacks.webp')">ADD</button>
+
+      <div class="qty-box hidden">
+        <button class="minus"onclick="decreaseQty('KurKure')">−</button>
+        <span class="qty">1</span>
+        <button class="plus"onclick="increaseQty('KurKure')">+</button>
+      </div>
+
+      <div class="price-row">
+        <span class="price">₹18</span>
+      </div>
+
+      <div class="offer">₹2 OFF</div>
+
+      <h3>KurKure</h3>
+
+      <p>75 g</p>
+
+    </div>
+
+    <!-- PRODUCT 4 -->
+
+    <div class="product-card">
+
+      <div class="product-image">
+        <img src="Haldiram-s-Aloo-Bhujia-Savory.webp">
+      </div>
+
+      <button class="add-cart-btn"onclick="addToCart('Aloo Bhujia', 48, 'Haldiram-s-Aloo-Bhujia-Savory.webp')">ADD</button>
+
+      <div class="qty-box hidden">
+        <button class="minus"onclick="decreaseQty('Aloo Bhujia')">−</button>
+        <span class="qty">1</span>
+        <button class="plus"onclick="increaseQty('Aloo Bhujia')">+</button>
+      </div>
+
+      <div class="price-row">
+        <span class="price">₹48</span>
+      </div>
+
+      <div class="offer">₹7 OFF</div>
+
+      <h3>Aloo Bhujia</h3>
+
+      <p>200 g</p>
+
+    </div>
+
+    <!-- PRODUCT 5 -->
+
+    <div class="product-card">
+
+      <div class="product-image">
+        <img src="Coca-Cola.webp">
+      </div>
+
+      <button class="add-cart-btn" onclick="addToCart('Coca Cola', 38, 'Coca-Cola.webp')">ADD</button>
+
+      <div class="qty-box hidden">
+        <button class="minus"onclick="decreaseQty('Coca Cola')">−</button>
+        <span class="qty">1</span>
+        <button class="plus"onclick="decreaseQty('Coca Cola')">+</button>
+      </div>
+
+      <div class="price-row">
+        <span class="price">₹38</span>
+      </div>
+
+      <div class="offer">₹2 OFF</div>
+
+      <h3>Coca Cola</h3>
+
+      <p>750 ml</p>
+
+    </div>
+
+    <!-- PRODUCT 6 -->
+
+    <div class="product-card">
+
+      <div class="product-image">
+        <img src="Sprite-Lemon-Soft-Drink.webp">
+      </div>
+
+      <button class="add-cart-btn"onclick="addToCart('Sprite', 96, 'Sprite-Lemon-Soft-Drink.webp')">ADD</button>
+
+      <div class="qty-box hidden">
+        <button class="minus"onclick="decreaseQty('Sprite')">−</button>
+        <span class="qty">1</span>
+        <button class="plus"onclick="increaseQty('Sprite')">+</button>
+      </div>
+
+      <div class="price-row">
+        <span class="price">₹96</span>
+      </div>
+
+      <div class="offer">₹4 OFF</div>
+
+      <h3>Sprite</h3>
+
+      <p>2.25 L</p>
+
+    </div>
+
+
+  </div>
+
+</section>
+
+
+<section class="products-section">
+
+  <div class="title-row">
+  <h2 class="section-title">Electronics</h2>
+  <a href="electronics.html" class="see-all">See All</a>
+</div>
+
+
+  <!-- 8 ITEMS IN ONE ROW -->
+
+  <div class="products-grid">
+
+    <!-- PRODUCT 1 -->
+
+    <div class="product-card">
+
+      <div class="product-image">
+        <img src="LED-Rice-Light-Gold.webp">
+      </div>
+
+      <button class="add-cart-btn" onclick="addToCart('LED Light Gold', 69, 'LED-Rice-Light-Gold.webp')">ADD</button>
+
+      <div class="qty-box hidden">
+        <button class="minus"onclick="decreaseQty('LED Light Gold')">−</button>
+        <span class="qty">1</span>
+        <button class="plus"onclick="increaseQty('LED Light Gold')">+</button>
+      </div>
+
+      <div class="price-row">
+        <span class="price">₹69</span>
+      </div>
+
+      <div class="offer">₹100 OFF</div>
+
+      <h3>LED Light Gold</h3>
+
+      <p>1 pc</p>
+
+    </div>
+
+    <!-- PRODUCT 2 -->
+
+    <div class="product-card">
+
+      <div class="product-image">
+        <img src="Color-White-Led.webp">
+      </div>
+
+      <button class="add-cart-btn"onclick="addToCart('Color White Led', 59, 'Color-White-Led.webp')">ADD</button>
+
+      <div class="qty-box hidden">
+        <button class="minus"onclick="decreaseQty('Color White Led')">−</button>
+        <span class="qty">1</span>
+        <button class="plus"onclick="increaseQty('Color White Led')">+</button>
+      </div>
+
+      <div class="price-row">
+        <span class="price">₹59</span>
+      </div>
+
+      <div class="offer">₹50 OFF</div>
+
+      <h3>Color White Led</h3>
+
+      <p>1 pc</p>
+
+    </div>
+
+    <!-- PRODUCT 3 -->
+
+    <div class="product-card">
+
+      <div class="product-image">
+        <img src="Smartwatch-Midnight-Gold.webp">
+      </div>
+
+      <button class="add-cart-btn"onclick="addToCart('Smartwatch Midnight Gold', 1299, 
+      'Smartwatch-Midnight-Gold.webp')">ADD</button>
+
+      <div class="qty-box hidden">
+        <button class="minus"onclick="decreaseQty('Smartwatch Midnight Gold')">−</button>
+        <span class="qty">1</span>
+        <button class="plus"onclick="increaseQty('Smartwatch Midnight Gold')">+</button>
+      </div>
+
+      <div class="price-row">
+        <span class="price">₹1299</span>
+      </div>
+
+      <div class="offer">₹500 OFF</div>
+
+      <h3>Smartwatch Midnight Gold</h3>
+
+      <p>1 pc</p>
+
+    </div>
+
+    <!-- PRODUCT 4 -->
+
+    <div class="product-card">
+
+      <div class="product-image">
+        <img src="Charging Cable.webp">
+      </div>
+
+      <button class="add-cart-btn"onclick="addToCart('Charging Cable', 179, 'Charging Cable.webp')">ADD</button>
+
+      <div class="qty-box hidden">
+        <button class="minus"onclick="decreaseQty('Charging Cable')">−</button>
+        <span class="qty">1</span>
+        <button class="plus"onclick="increaseQty('Charging Cable')">+</button>
+      </div>
+
+      <div class="price-row">
+        <span class="price">₹179</span>
+      </div>
+
+      <div class="offer">₹50 OFF</div>
+
+      <h3>Charging Cable</h3>
+
+      <p>1 pc</p>
+
+    </div>
+
+    <!-- PRODUCT 5 -->
+
+    <div class="product-card">
+
+      <div class="product-image">
+        <img src="Earbuds.webp">
+      </div>
+
+      <button class="add-cart-btn"onclick="addToCart('boAt Earbuds', 1599, 'Earbuds.webp')">ADD</button>
+
+      <div class="qty-box hidden">
+        <button class="minus"onclick="decreaseQty('boAt Earbuds')">−</button>
+        <span class="qty">1</span>
+        <button class="plus"onclick="increaseQty('boAt Earbuds')">+</button>
+      </div>
+
+      <div class="price-row">
+        <span class="price">₹1599</span>
+      </div>
+
+      <div class="offer">₹500 OFF</div>
+
+      <h3>boAt Earbuds</h3>
+
+      <p>1 pc</p>
+
+    </div>
+
+    <!-- PRODUCT 6 -->
+
+    <div class="product-card">
+
+      <div class="product-image">
+        <img src="iron.webp">
+      </div>
+
+      <button class="add-cart-btn"onclick="addToCart('Iron Box', 1199, 'iron.webp')">ADD</button>
+
+      <div class="qty-box hidden">
+        <button class="minus"onclick="decreaseQty('Iron Box')">−</button>
+        <span class="qty">1</span>
+        <button class="plus"onclick="increaseQty('Iron Box')">+</button>
+      </div>
+
+      <div class="price-row">
+        <span class="price">₹1199</span>
+      </div>
+
+      <div class="offer">₹1000 OFF</div>
+
+      <h3>Iron Box</h3>
+
+      <p>1 pc</p>
+
+    </div>
+
+
+  </div>
+
+</section>
+
+
+<!-- ================= HOW IT WORKS SECTION ================= -->
+
+<section class="how-it-works">
+
+  <h2>How it Works</h2>
+
+  <div class="works-container">
+
+    <!-- CARD 1 -->
+
+    <div class="work-card">
+
+      <img src="smartphone.webp" alt="Open App">
+
+      <h3>Open the app</h3>
+
+      <p>
+        Choose from over 7000 products across groceries,
+        fresh fruits & veggies, meat, pet care,
+        beauty items & more
+      </p>
+
+    </div>
+
+    <!-- CARD 2 -->
+
+    <div class="work-card">
+
+      <img src="checklist.webp" alt="Place Order">
+
+      <h3>Place an order</h3>
+
+      <p>
+        Add your favourite items to the cart
+        & avail the best offers
+      </p>
+
+    </div>
+
+    <!-- CARD 3 -->
+
+    <div class="work-card">
+
+      <img src="buy-one-get-one-free.webp" alt="Delivery">
+
+      <h3>Get free delivery</h3>
+
+      <p>
+        Experience lighting-fast speed &
+        get all your items delivered in minutes
+      </p>
+
+    </div>
+
+  </div>
+
+</section>
+
+
+
+<!-- ================= FOOTER ================= -->
+
+<footer class="footer">
+
+  <!-- TOP FOOTER -->
+
+  <div class="footer-top">
+
+    <!-- BRAND -->
+
+    <div class="footer-box">
+        <a href="index.html">
+            <img src="Stackly-logo-Blue.webp" class="footer-logo"></a>
+
+      <p>
+        Get groceries, fruits, vegetables and daily essentials
+        delivered to your doorstep in minutes.
+      </p>
+
+      <div class="social-icons">
+
+        <a href="404.html"><i class="fa-brands fa-facebook-f"></i></a>
+
+        <a href="404.html"><i class="fa-brands fa-instagram"></i></a>
+
+        <a href="404.html"><i class="fa-brands fa-x-twitter"></i></a>
+
+        <a href="404.html"><i class="fa-brands fa-linkedin-in"></i></a>
+
+      </div>
+
+    </div>
+
+    <!-- COMPANY -->
+
+    <div class="footer-box">
+
+      <h3>Categories</h3>
+
+      <a href="vegetables.html">Vegetables</a>
+      <a href="fruits.html">Fruits</a>
+      <a href="dairy.htm">Dairy & Bread</a>
+      <a href="meat.html">Meat & Egg</a>
+      <a href="snacks.html">Snacks & Drinks</a>
+      <a href="electronics.html">Electronics</a>
+      <a href="cleaning.html">Cleaning Essentials</a>
+      <a href="fashion.html">Fashion</a>
+      <a href="about.html">About Us</a>
+      <a href="Contact.html">Contact Us</a>
+
+
+    </div>
+
+    <!-- HELP -->
+
+    <div class="footer-box">
+
+      <h3>Help</h3>
+
+      <a href="404.html">Customer Support</a>
+      <a href="404.html">FAQs</a>
+      <a href="404.html">Terms & Conditions</a>
+      <a href="404.html">Privacy Policy</a>
+
+    </div>
+
+    <!-- CONTACT -->
+
+    <div class="footer-box">
+
+      <h3>Contact</h3>
+
+      <p>Email : support@stackly.com</p>
+
+      <p>Phone : +91 9876543210</p>
+
+      <p>Chennai, Tamil Nadu</p>
+
+    </div>
+
+  </div>
+
+  <!-- BOTTOM FOOTER -->
+
+  <div class="footer-bottom">
+
+    <p>
+      © 2026 Stackly Grocery. All Rights Reserved.
+    </p>
+
+  </div>
+
+</footer>
+  <script src="index.js"></script>
+
+</body>
+</html>

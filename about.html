@@ -1,0 +1,350 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>About Us</title>
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="index.css">
+
+  <!-- Google Font -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+  <!-- Font Awesome -->
+  <link rel="stylesheet"
+  href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body>
+
+    <!-- ================= DOT LOADER ================= -->
+
+<div class="loader-wrapper">
+
+  <div class="dot-loader">
+
+    <!-- LOGO -->
+
+    <img src="Stackly-logo-Blue.webp" class="loader-logo">
+
+    <h1>STACKLY MART</h1>
+
+    <!-- DOTS -->
+
+    <div class="dots">
+
+      <span></span>
+      <span></span>
+      <span></span>
+
+    </div>
+
+    <p>Fresh Grocery Loading...</p>
+
+  </div>
+
+</div>
+
+  <!-- HEADER -->
+  <header class="header">
+
+    <div class="top-header">
+
+      <div class="logo">
+        <a href="index.html">
+            <img src="Stackly-logo-Blue.webp">
+        </a>
+      </div>
+
+      <div class="location-box" onclick="toggleLocation()">
+
+  <i class="fa-solid fa-location-dot"></i>
+
+  <div class="location-text">
+    <small>Deliver to</small>
+    <span id="selected-location">Select Location</span>
+  </div>
+
+  <i class="fa-solid fa-angle-down"></i>
+
+</div>
+
+<!-- DROPDOWN -->
+<div class="location-dropdown" id="locationDropdown">
+
+  <input type="text"
+         placeholder="Search location..."
+         onkeyup="filterLocation(this.value)">
+
+  <ul id="locationList">
+
+    <li onclick="setLocation('Chennai - Anna Nagar')">Chennai - Anna Nagar</li>
+    <li onclick="setLocation('Chennai - T Nagar')">Chennai - T Nagar</li>
+    <li onclick="setLocation('Chennai - Velachery')">Chennai - Velachery</li>
+    <li onclick="setLocation('Chennai - OMR')">Chennai - OMR</li>
+    <li onclick="setLocation('Chennai - Tambaram')">Chennai - Tambaram</li>
+
+  </ul>
+
+</div>
+
+      <div class="search-box">
+
+  <input type="text" id="searchInput" placeholder='Search for "cheese slices"'>
+
+  <a class="search-btn" onclick="handleSearch()">
+    <i class="fa-solid fa-magnifying-glass"></i>
+  </a>
+
+</div>
+
+<p id="searchError" class="error-msg"></p>
+      <div class="header-icons">
+
+        <div class="icon-box">
+          <a href="login.html"><i class="fa-regular fa-user"></i></a>
+          <span>Login</span>
+        </div>
+
+        <div class="icon-box">
+          <a href="cart.html"><i class="fa-solid fa-cart-shopping"></i></a>
+          <span>Cart</span>
+        </div>
+
+      </div>
+
+    </div>
+
+    <!-- MENU -->
+
+    <div class="hamburger" id="hamburger">
+  <i class="fa-solid fa-bars"></i>
+</div>
+
+<!-- OVERLAY -->
+<div class="menu-overlay" id="menuOverlay"></div>
+
+<!-- MOBILE MENU -->
+<div class="menu-bar" id="menuBar">
+
+  <!-- TOP -->
+  <div class="mobile-menu-top">
+
+    <div class="close-menu" id="closeMenu">
+      &times;
+    </div>
+
+  </div>
+
+  <!-- LINKS -->
+  <div class="menu">
+
+    <a href="index.html" class="active">
+      <i class="fa-solid fa-house"></i>
+      Home
+    </a>
+
+    <a href="vegetables.html">
+      <i class="fa-solid fa-carrot"></i>
+      Vegetables
+    </a>
+
+    <a href="fruits.html">
+      <i class="fa-solid fa-apple-whole"></i>
+      Fruits
+    </a>
+
+    <a href="dairy.html">
+      <i class="fa-solid fa-cheese"></i>
+      Dairy & Bread
+    </a>
+
+    <a href="meat.html">
+      <i class="fa-solid fa-drumstick-bite"></i>
+      Meat & Egg
+    </a>
+
+    <a href="snacks.html">
+      <i class="fa-solid fa-cookie-bite"></i>
+      Snacks & Drinks
+    </a>
+
+    <a href="electronics.html">
+      <i class="fa-solid fa-headphones"></i>
+      Electronics
+    </a>
+
+    <a href="cleaning.html">
+      <i class="fa-solid fa-pump-soap"></i>
+      Cleaning
+    </a>
+
+    <a href="fashion.html">
+      <i class="fa-solid fa-shirt"></i>
+      Fashion
+    </a>
+
+    <a href="about.html">
+      <i class="fa-solid fa-circle-info"></i>
+      About
+    </a>
+
+    <a href="Contact.html">
+      <i class="fa-solid fa-phone"></i>
+      Contact
+    </a>
+
+  </div>
+
+</div>
+
+
+  </header>
+
+  <section class="about-hero">
+
+  <h1>About Stackly Mart</h1>
+
+  <p>
+    Your trusted online grocery platform delivering fresh essentials, fruits,
+    vegetables, dairy products, snacks, and more right to your doorstep.
+  </p>
+
+</section>
+
+<section class="about-us">
+
+  <h2>Who We Are</h2>
+
+  <p>
+    Stackly Mart is a modern grocery delivery service focused on speed, quality,
+    and affordability. We aim to make daily shopping simple and convenient.
+  </p>
+
+  <p>
+    With a wide range of fresh products and fast delivery service, we ensure
+    customers get everything they need without hassle.
+  </p>
+
+  <h3>Our Mission</h3>
+
+  <p>
+    To provide fast, reliable, and affordable grocery delivery for everyone.
+  </p>
+
+  <h3>Our Values</h3>
+
+  <ul>
+    <li>✔ Fresh & quality products</li>
+    <li>✔ Fast delivery service</li>
+    <li>✔ Affordable pricing</li>
+    <li>✔ Customer satisfaction</li>
+  </ul>
+
+  <h3>Why Choose Us?</h3>
+
+  <p>
+    Because we don’t just deliver groceries — we deliver trust, freshness,
+    and happiness to your home.
+  </p>
+
+</section>
+
+
+<!-- ================= FOOTER ================= -->
+
+<footer class="footer">
+
+  <!-- TOP FOOTER -->
+
+  <div class="footer-top">
+
+    <!-- BRAND -->
+
+    <div class="footer-box">
+        <a href="index.html">
+            <img src="Stackly-logo-Blue.webp" class="footer-logo"></a>
+
+      <p>
+        Get groceries, fruits, vegetables and daily essentials
+        delivered to your doorstep in minutes.
+      </p>
+
+      <div class="social-icons">
+
+        <a href="404.html"><i class="fa-brands fa-facebook-f"></i></a>
+
+        <a href="404.html"><i class="fa-brands fa-instagram"></i></a>
+
+        <a href="404.html"><i class="fa-brands fa-x-twitter"></i></a>
+
+        <a href="404.html"><i class="fa-brands fa-linkedin-in"></i></a>
+
+      </div>
+
+    </div>
+
+    <!-- COMPANY -->
+
+    <div class="footer-box">
+
+      <h3>Categories</h3>
+
+      <a href="vegetables.html">Vegitables</a>
+      <a href="fruits.html">Fruits</a>
+      <a href="dairy.htm">Dairy & Bread</a>
+      <a href="meat.html">Meat & Egg</a>
+      <a href="snacks.html">Snacks & Drinks</a>
+      <a href="electronics.html">Electronics</a>
+      <a href="cleaning.html">Cleaning Essentials</a>
+      <a href="fashion.html">Fashion</a>
+      <a href="about.html">About Us</a>
+      <a href="Contact.html">Contact Us</a>
+
+
+    </div>
+
+    <!-- HELP -->
+
+    <div class="footer-box">
+
+      <h3>Help</h3>
+
+      <a href="404.html">Customer Support</a>
+      <a href="404.html">FAQs</a>
+      <a href="404.html">Terms & Conditions</a>
+      <a href="404.html">Privacy Policy</a>
+
+    </div>
+
+    <!-- CONTACT -->
+
+    <div class="footer-box">
+
+      <h3>Contact</h3>
+
+      <p>Email : support@stackly.com</p>
+
+      <p>Phone : +91 9876543210</p>
+
+      <p>Chennai, Tamil Nadu</p>
+
+    </div>
+
+  </div>
+
+  <!-- BOTTOM FOOTER -->
+
+  <div class="footer-bottom">
+
+    <p>
+      © 2026 Stackly Grocery. All Rights Reserved.
+    </p>
+
+  </div>
+
+</footer>
+  <script src="index.js"></script>
+
+</body>
+</html>

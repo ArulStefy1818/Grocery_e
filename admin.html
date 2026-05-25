@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Admin Dashboard | Stackly Mart</title>
+
+  <link rel="stylesheet" href="admin.css">
+
+  <link rel="stylesheet"
+  href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+
+<body>
+
+<!-- SIDEBAR -->
+
+<div class="sidebar">
+
+    <div class="logo-img">
+        <a href="admin.html">
+            <img src="Stackly-logo-Blue.webp" alt="stackly">
+        </a>
+    </div>
+
+   
+
+  <ul>
+
+    <li>
+      <a href="admin.html">
+        <i class="fa-solid fa-chart-line"></i>
+        <span>Dashboard</span>
+      </a>
+    </li>
+
+    <li>
+      <a href="order.html">
+        <i class="fa-solid fa-basket-shopping"></i>
+        <span>Orders</span>
+      </a>
+    </li>
+
+    <li>
+      <a href="product.html">
+        <i class="fa-solid fa-box"></i>
+        <span>Products</span>
+      </a>
+    </li>
+
+    <li>
+      <a href="customers.html">
+        <i class="fa-solid fa-users"></i>
+        <span>Customers</span>
+      </a>
+    </li>
+
+    <li>
+      <a href="analytics.html">
+        <i class="fa-solid fa-chart-pie"></i>
+        <span>Analytics</span>
+      </a>
+    </li>
+
+    <li>
+      <a href="index.html">
+        <i class="fa-solid fa-right-from-bracket"></i>
+        <span>Logout</span>
+      </a>
+    </li>
+
+  </ul>
+
+</div>
+
+<!-- MAIN -->
+
+<div class="main">
+
+  <!-- TOPBAR -->
+
+  <div class="topbar">
+
+    <h1>Admin Dashboard</h1>
+
+    <div class="admin-box">
+
+  <i class="fa-solid fa-user"></i>
+
+  <div>
+    <h4>Admin</h4>
+    <p id="adminEmail"></p>
+  </div>
+
+</div>
+
+  </div>
+
+  <!-- CARDS -->
+
+  <div class="cards">
+
+    <div class="card">
+      <i class="fa-solid fa-cart-shopping"></i>
+      <h2 id="orders">0</h2>
+      <p>Total Orders</p>
+    </div>
+
+    <div class="card">
+      <i class="fa-solid fa-indian-rupee-sign"></i>
+      <h2 id="revenue">₹0</h2>
+      <p>Total Revenue</p>
+    </div>
+
+    <div class="card">
+      <i class="fa-solid fa-users"></i>
+      <h2 id="customers">0</h2>
+      <p>Customers</p>
+    </div>
+
+    <div class="card">
+      <i class="fa-solid fa-box"></i>
+      <h2 id="products">0</h2>
+      <p>Products</p>
+    </div>
+
+  </div>
+
+  <!-- TABLE -->
+
+  <div class="table-section">
+
+    <div class="table-header">
+
+      <h2>Recent Orders</h2>
+
+      <a href="404.html"><button>
+        View All
+      </button></a>
+
+    </div>
+
+    <table>
+
+      <tr>
+        <th>Order ID</th>
+        <th>Customer</th>
+        <th>Amount</th>
+        <th>Status</th>
+      </tr>
+
+      <tr>
+        <td>#ORD1025</td>
+        <td>Rahul</td>
+        <td>₹1,250</td>
+        <td>
+          <span class="status completed">
+            Completed
+          </span>
+        </td>
+      </tr>
+
+      <tr>
+        <td>#ORD1026</td>
+        <td>Anitha</td>
+        <td>₹980</td>
+        <td>
+          <span class="status pending">
+            Pending
+          </span>
+        </td>
+      </tr>
+
+      <tr>
+        <td>#ORD1027</td>
+        <td>John</td>
+        <td>₹2,100</td>
+        <td>
+          <span class="status completed">
+            Completed
+          </span>
+        </td>
+      </tr>
+
+    </table>
+
+  </div>
+
+  <!-- CHART -->
+
+  <div class="chart-box">
+
+    <h2>Monthly Sales</h2>
+
+    <div class="chart">
+
+      <div class="bar"></div>
+      <div class="bar"></div>
+      <div class="bar"></div>
+      <div class="bar"></div>
+      <div class="bar"></div>
+      <div class="bar"></div>
+
+    </div>
+
+  </div>
+
+</div>
+
+<script src="admin.js"></script>
+
+</body>
+</html>
